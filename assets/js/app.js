@@ -40,7 +40,20 @@
         <ul class="svc-inc">${t.inc.map(x => `<li><span class="dot">${CHECK}</span>${x}</li>`).join("")}</ul>
       </div>`;
     }).join("");
+    evenRows();
   }
+  /* Deux cartes d'une même rangée = même hauteur (fermées), « Ce qui est compris » aligné. Une carte ouverte grandit seule. */
+  function evenRows() {
+    const g = $("#list"), mains = [...g.children].map(c => c.querySelector(".svc-main"));
+    mains.forEach(m => { m.style.minHeight = ""; });
+    if (getComputedStyle(g).gridTemplateColumns.split(" ").length < 2) return;
+    for (let i = 0; i < mains.length; i += 2) {
+      const pair = mains.slice(i, i + 2), h = Math.max(...pair.map(m => m.offsetHeight));
+      pair.forEach(m => { m.style.minHeight = h + "px"; });
+    }
+  }
+  addEventListener("resize", evenRows);
+  if (document.fonts) document.fonts.ready.then(evenRows);
   function toggle(id) { if (qty[id]) delete qty[id]; else qty[id] = 1; popped = id; save(); render(); popped = null; }
   $("#list").addEventListener("click", e => {
     const card = e.target.closest(".svc"); if (!card) return;
