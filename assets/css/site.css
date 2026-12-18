@@ -482,7 +482,7 @@ html:has(.sheet[open]) { overflow: hidden; }
 .case .lg-main .ct { width: 44%; }
 .case .lg-mono .ct { width: 40%; } .case .lg-badge .ct { width: 42%; }
 .lg-build figcaption { background: #EDE7D9; }
-.case .lg-anim video { object-fit: cover; height: calc(100% - 56px); }
+.case .lg-anim video { object-fit: cover; height: calc(100% - 56px); mix-blend-mode: screen; }
 .lg figcaption { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: auto 1fr; align-content: center; column-gap: 10px; row-gap: 4px; height: 56px; padding: 0 20px; border-top: 1px solid rgba(65,70,57,.12); font-size: 12px; line-height: 1.4; color: var(--ink); }
 .lg figcaption span { color: #8b8478; font-variant-numeric: tabular-nums; }
 .lg figcaption b { font-weight: 400; }
