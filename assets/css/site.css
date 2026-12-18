@@ -262,8 +262,8 @@ footer.wrap { padding-top: 72px; padding-bottom: 28px; }
 .foot .logo { color: var(--ink); }
 /* Pied de page : VERLAINE en Helvetica, le V crème dans un carré noir arrondi (l'en-tête garde Editor's Note) */
 .foot .logo { gap: 11px; }
-/* « VERLAINE » en GT Super Display épaissi (vectorisé), comme le logotype du haut */
-.foot .logo .logo-t { display: block; width: 98px; height: 13px; font-size: 0; background: currentColor; -webkit-mask: url(../img/verlaine-logotype.svg) center / contain no-repeat; mask: url(../img/verlaine-logotype.svg) center / contain no-repeat; }
+/* Même logotype que l'en-tête : le V du logo + « ERLAINE » en GT Super épaissi */
+.foot .logo .logo-t { display: block; width: 101px; height: 14px; font-size: 0; background: currentColor; -webkit-mask: url(../img/verlaine-wordmark.svg) center / contain no-repeat; mask: url(../img/verlaine-wordmark.svg) center / contain no-repeat; }
 .foot .logo i { position: relative; width: 30px; height: 30px; border-radius: 8px; background: currentColor; -webkit-mask: none; mask: none; }
 .foot .logo i::before { content: ""; position: absolute; inset: 22%; background: var(--bg); -webkit-mask: url(../img/v-star.svg) center / contain no-repeat; mask: url(../img/v-star.svg) center / contain no-repeat; }
 .foot a:not(.logo):hover { color: var(--ink); }
