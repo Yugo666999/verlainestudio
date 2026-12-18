@@ -1,0 +1,22 @@
+# Réglages locaux
+.claude/
+.DS_Store
+# Polices de bureau non utilisées par le site (licences desktop : ne pas publier)
+assets/fonts/*.otf
+assets/fonts/*.ttf
+assets/fonts/verlaine-logo.woff
+# Anciennes images non utilisées (placeholders, anciens portraits)
+assets/img/ph/band.jpg
+assets/img/ph/hero.jpg
+assets/img/ph/proj-3.jpg
+assets/img/ph/proj-2.jpg
+assets/img/ph/concept-mousson.jpg
+assets/img/ph/proj-1.jpg
+assets/img/ph/studio.jpg
+assets/img/ph/hero-day.jpg
+assets/img/ph/concept-terrasses.jpg
+assets/img/ph/pack-1.jpg
+assets/img/ph/concept-sable.jpg
+assets/img/ph/pack-2.jpg
+assets/img/ph/pack-3.jpg
+assets/img/studio-portrait*.jpg
