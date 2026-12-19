@@ -7,7 +7,7 @@ window.OFFER = {
   quoteValidityDays: 30,
 
   contact: {
-    whatsapp: "6281995998883",          // sans + ni espaces (numéro de la facture Lavender, à confirmer)
+    whatsapp: "84377906307",            // WhatsApp Business Verlaine, sans + ni espaces
     instagram: "verlainecreative",
     email: "",                          // à renseigner : vide = lien masqué
     formEndpoint: "",                   // ex. https://formspree.io/f/xxxx : vide = envoi par WhatsApp
