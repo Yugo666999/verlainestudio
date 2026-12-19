@@ -100,8 +100,10 @@
     if (O.contact.formEndpoint) {
       try {
         const res = await fetch(O.contact.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ ...f, selection: summary(), total: C.total(qty).total, lang: lang() }) });
-        if (!res.ok) throw 0;
+          body: JSON.stringify({ ...f, selection: summary(), total: L.money(C.total(qty).total), lang: lang(),
+            _subject: `Demande de devis · ${f.name.trim()}`, _template: "table", _replyto: f.email.trim() || undefined }) });
+        const out = await res.json().catch(() => ({}));
+        if (!res.ok || String(out.success) === "false") throw 0;
         msg.textContent = L.t("f.ok"); e.target.reset();
       } catch (_) { msg.textContent = L.t("f.err"); }
     } else {

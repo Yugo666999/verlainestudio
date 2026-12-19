@@ -10,7 +10,7 @@ window.OFFER = {
     whatsapp: "84377906307",            // WhatsApp Business Verlaine, sans + ni espaces
     instagram: "verlainecreative",
     email: "",                          // à renseigner : vide = lien masqué
-    formEndpoint: "",                   // ex. https://formspree.io/f/xxxx : vide = envoi par WhatsApp
+    formEndpoint: "https://formsubmit.co/ajax/contact@verlainestudio.com", // FormSubmit : demandes envoyées par email (vide = envoi par WhatsApp)
     founder: "Hugo Bouget"
   },
 
