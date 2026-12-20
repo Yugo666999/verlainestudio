@@ -4,7 +4,7 @@ window.I18N = {
     "meta.title": "Verlaine · Sell your villas for more",
     "nav.work": "Projects", "nav.how": "Why us", "nav.contact": "Contact", "nav.cta": "Get a quote",
 
-    "hero.h1": "Sell your villas for more.",
+    "hero.h1": "Sell higher and faster",
     "hero.lead": "Choose what you need. Your quote updates instantly.",
 
     "list.h": "What do you need?", "list.hint": "Everything is included in each block", "list.more": "What's included",
@@ -100,7 +100,7 @@ window.I18N = {
     "meta.title": "Verlaine · Vendez vos villas plus cher",
     "nav.work": "Projets", "nav.how": "Pourquoi nous", "nav.contact": "Contact", "nav.cta": "Devis",
 
-    "hero.h1": "Vendez vos villas plus cher.",
+    "hero.h1": "Vendez plus cher et plus vite",
     "hero.lead": "Choisissez ce dont vous avez besoin. Votre devis se calcule tout de suite.",
 
     "list.h": "De quoi avez-vous besoin ?", "list.hint": "Tout est compris dans chaque bloc", "list.more": "Ce qui est compris",
