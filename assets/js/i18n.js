@@ -14,6 +14,10 @@ window.I18N = {
     "tot.roi": "Pays for itself if you sell one {p} villa just {x} higher.",
     "tot.pay": "50% to start, 50% on delivery.",
 
+    "ba.eyebrow": "Before / After", "ba.h2": "The same villas, another league", "ba.sub": "Drag the line. On the left, an off-plan project presented the way you see everywhere. On the right, the same project by Verlaine.",
+    "ba.before": "Before", "ba.after": "After", "ba.web": "Website",
+    "ba.logo": "Logo", "ba.mob": "Mobile site", "ba.social": "Instagram",
+    "ba.r": "3D render", "ba.vis": "Visual", "ba.deck": "Deck", "ba.note": "Fictional project, created for this example.", "ba.drag": "Move the line to compare",
     "work.eyebrow": "Projects", "work.h2": "Recent work", "work.all": "Write to us",
     "work.lav": "Kuta, Lombok", "work.lav.tags": "Brand · 3D · Social · Website", "work.client": "Client project", "work.concept": "Concept study",
     "work.c.tags": "Brand · 3D · Website",
@@ -110,6 +114,10 @@ window.I18N = {
     "tot.roi": "Remboursé si vous vendez une villa à {p} seulement {x} plus cher.",
     "tot.pay": "50 % au démarrage, 50 % à la livraison.",
 
+    "ba.eyebrow": "Avant / Après", "ba.h2": "Les mêmes villas, une autre catégorie", "ba.sub": "Faites glisser la ligne. À gauche, un projet sur plan présenté comme on en voit partout. À droite, le même projet par Verlaine.",
+    "ba.before": "Avant", "ba.after": "Après", "ba.web": "Site web",
+    "ba.logo": "Logo", "ba.mob": "Site mobile", "ba.social": "Instagram",
+    "ba.r": "Rendu 3D", "ba.vis": "Visuel", "ba.deck": "Deck", "ba.note": "Projet fictif, créé pour l'exemple.", "ba.drag": "Déplacez la ligne pour comparer",
     "work.eyebrow": "Projets", "work.h2": "Nos réalisations", "work.all": "Nous écrire",
     "work.lav": "Kuta, Lombok", "work.lav.tags": "Marque · 3D · Réseaux · Site web", "work.client": "Projet client", "work.concept": "Étude conceptuelle",
     "work.c.tags": "Marque · 3D · Site web",

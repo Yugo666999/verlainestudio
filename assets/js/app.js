@@ -124,7 +124,7 @@
   modal.addEventListener("click", e => { if (e.target === modal || e.target.closest("[data-close]")) modal.close(); });
 
   /* Fiche projet : s'ouvre au clic sur une carte de « Nos réalisations » */
-  const sheet = $("#proj"), P = window.PROJECTS;
+  const sheet = $("#proj"), P = window.PROJECTS.filter(p => !p.preview);   /* les aperçus flous ne s'ouvrent pas */
   let cur = 0;
   function showProject(i) {
     cur = (i + P.length) % P.length;
@@ -237,6 +237,22 @@
   addEventListener("resize", railUpd);
   railUpd();
 
+  /* Avant / après : la ligne suit le doigt ou la souris ; les flèches du clavier passent par le curseur caché */
+  const ba = $("#baBox");
+  if (ba) {
+    const range = ba.querySelector(".ba-range");
+    const setX = p => { const m = 28 / ba.clientWidth * 100; p = Math.max(m, Math.min(100 - m, p)); ba.style.setProperty("--x", p + "%"); range.value = Math.round(p); };
+    const at = e => { const r = ba.getBoundingClientRect(); setX((e.clientX - r.left) / r.width * 100); };
+    let drag = false;
+    ba.addEventListener("pointerdown", e => { drag = true; ba.setPointerCapture(e.pointerId); at(e); });
+    ba.addEventListener("pointermove", e => { if (drag) at(e); });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach(t => ba.addEventListener(t, () => { drag = false; }));
+    range.addEventListener("input", () => setX(+range.value));
+    L.on(() => range.setAttribute("aria-label", L.t("ba.drag")));
+    // Animations en pause quand le bloc sort de l'écran
+    if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => ba.classList.toggle("off", !e.isIntersecting))).observe(ba);
+  }
+
   function render() { renderList(); renderQuote(); }
   L.on(render);
   L.apply();
@@ -248,3 +264,9 @@
   new IntersectionObserver(es => { quoteSeen = es[0].isIntersecting; onScroll(); }).observe($("#quote"));
   addEventListener("scroll", onScroll, { passive: true });
 })();
+
+// Avant / après : les mockups animés de l’après préviennent quand ils tournent, on masque alors l’image fixe
+addEventListener("message", e => {
+  if (e.data !== "ombara-live") return;
+  document.querySelectorAll("iframe.ba-live").forEach(f => { if (f.contentWindow === e.source) f.parentNode.classList.add("is-live"); });
+});

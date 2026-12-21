@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/><style>*{box-sizing:border-box;margin:0;padding:0}body{-webkit-font-smoothing:antialiased;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}img{display:block}body{width:390px;background:#E8E1D5;color:#2C251F}
+.hero{position:relative;height:760px;overflow:hidden;color:#F3EEE6} .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 70%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,15,.4),rgba(20,18,15,0) 24%,rgba(20,18,15,0) 46%,rgba(20,18,15,.66))}
+.nav{position:absolute;z-index:2;left:22px;right:22px;top:26px;display:flex;align-items:center;justify-content:space-between} .bg{display:grid;gap:7px} .bg i{display:block;width:26px;height:1px;background:#F3EEE6}
+.hx{position:absolute;z-index:2;left:22px;right:22px;bottom:34px} .tag{display:inline-block;font-size:11px;font-weight:400;padding:7px 13px;border-radius:99px;border:1px solid rgba(243,238,230,.6);margin-bottom:18px}
+h1{font-size:50px;line-height:.96;letter-spacing:-.045em;font-weight:300;margin-bottom:26px}
+.rsv{display:inline-flex;align-items:center;gap:12px;background:#F3EEE6;color:#2C251F;font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;padding:5px 5px 5px 18px;border-radius:99px} .rsv i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #2C251F}
+.k{font-size:11px;font-weight:400;letter-spacing:.06em;color:#8C8579} em{font-style:normal;color:#8C8579}
+.about{padding:56px 22px} .about h2{font-size:31px;line-height:1.1;letter-spacing:-.03em;font-weight:300;margin:18px 0 30px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#2C251F;color:#F3EEE6;font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;padding:5px 5px 5px 18px;border-radius:99px}
+.pill i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#F3EEE6;color:#2C251F} .pill.lt{background:#F3EEE6;color:#2C251F} .pill.lt i{background:#2C251F;color:#F3EEE6}
+.dark{background:#1B1916;color:#F3EEE6;padding:56px 22px} .dark h3{font-size:36px;line-height:1;letter-spacing:-.035em;font-weight:300;margin-bottom:28px} .dark h3 em{color:#C9B89E} .dark img{width:100%;height:240px;object-fit:cover;border-radius:14px}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px;margin-top:36px;border-top:1px solid #34302b;padding-top:28px} .st b{font-size:44px;font-weight:300;letter-spacing:-.04em} .st p{font-size:12px;color:#8C8579;margin-top:4px}
+.vl{padding:56px 22px 30px} .vl h2,.mat h2,.ct h2{font-size:38px;letter-spacing:-.04em;font-weight:300;line-height:1;margin-bottom:28px} .vs{margin-bottom:26px} .vs img{width:100%;height:250px;object-fit:cover;border-radius:14px} .vs h5{font-size:16px;font-weight:400;margin-top:12px} .vs p{font-size:12px;color:#8C8579;margin-top:2px}
+.mat{padding:50px 22px;border-top:1px solid #d6ccbd} .mat h2{margin-top:14px} .mg{display:grid;grid-template-columns:1fr 1fr;gap:12px} .mt img{width:100%;height:190px;object-fit:cover;border-radius:12px} .mt h5{font-size:14px;font-weight:400;margin-top:10px}
+.quote{position:relative;height:520px;overflow:hidden} .quote img{width:100%;height:100%;object-fit:cover;object-position:42% 50%} .quote h2{position:absolute;left:22px;right:22px;bottom:30px;color:#F3EEE6;font-size:42px;line-height:1;letter-spacing:-.045em;font-weight:300}
+.ct{background:#4A4F3E;color:#F3EEE6;padding:56px 22px} .ct h2 em{color:#C9B89E} .ct p{font-size:13px;opacity:.8;margin-top:34px}
+footer{background:#1B1916;color:#8C8579;padding:84px 22px 30px;text-align:center;font-size:12px} .big{margin-bottom:24px}</style><style>
+html,body{height:100%;overflow:hidden;background:#1B1916}body{width:auto!important}
+#pg{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;background:#E8E1D5}
+:root{--e:cubic-bezier(.16,1,.3,1)}
+.r{opacity:0;translate:0 24px;transition:opacity .85s var(--e) var(--dl,0s),translate 1.05s var(--e) var(--dl,0s)}
+.rd{opacity:0;translate:0 -14px;transition:opacity 1s var(--e) var(--dl,0s),translate 1.2s var(--e) var(--dl,0s)}
+.r.in,.rd.in{opacity:1;translate:0 0}
+.hl .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em 0 .1em;margin:-.08em 0 -.1em}
+.hl .w>span{display:inline-block;translate:0 110%;transition:translate 1.05s var(--e) calc(var(--dl,0s) + var(--k,0) * .045s)}
+.hl.in .w>span{translate:0 0}
+.ri{-webkit-clip-path:inset(100% 0 0 0);clip-path:inset(100% 0 0 0);scale:1.16;transition:clip-path 1.2s var(--e) var(--dl,0s),-webkit-clip-path 1.2s var(--e) var(--dl,0s),scale 1.7s var(--e) var(--dl,0s)}
+.ri.in{-webkit-clip-path:inset(0 0 0 0);clip-path:inset(0 0 0 0);scale:1}
+.kb{scale:1.14;transition:scale 7s cubic-bezier(.2,.6,.2,1)} .kb.in{scale:1}
+.pxs{scale:1.16}
+.pill i svg,.rsv i svg{animation:nudge 3.6s var(--e) infinite}
+@keyframes nudge{0%,62%,100%{translate:0 0}74%{translate:3px 0}86%{translate:0 0}}
+.nt,.nt *{transition:none!important}
+#pg{transition:opacity .7s ease}
+#pg.out{opacity:0}
+</style></head><body data-d="34" data-w="390"><div id="pg" style="width:390px"><section class="hero"><img class="kb" data-dl="" src="img/p5.jpg" style="--dl:0s"/><div class="nav rd" data-dl="" style="--dl:0.25s"><img alt="" src="img/the-ombara.png" style="display:block;width:181px;height:auto"/><span class="bg"><i></i><i></i></span></div>
+<div class="hx"><span class="tag r" data-dl="" style="--dl:0.5s">Eight private villas · Canggu</span><h1 class="hl" data-dl="" style="--dl:0.7s"><span class="w" style="--k:0"><span>Shaped</span></span> <span class="w" style="--k:1"><span>by</span></span> <span class="w" style="--k:2"><span>light,</span></span> <span class="w" style="--k:3"><span>held</span></span> <span class="w" style="--k:4"><span>in</span></span> <span class="w" style="--k:5"><span>shade</span></span></h1><a class="rsv r" data-dl="" style="--dl:1.2s">Book a private viewing<i><svg fill="none" height="14" stroke="currentColor" stroke-width="1.3" viewbox="0 0 16 16" width="14"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path></svg></i></a></div></section>
+<section class="about"><p class="k r">(01) ABOUT OMBARA</p><h2 class="r">Villas <em>where stone, timber and shade</em> are given room to breathe.</h2><a class="pill r">Explore the villas<i><svg fill="none" height="14" stroke="currentColor" stroke-width="1.3" viewbox="0 0 16 16" width="14"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></i></a></section>
+<section class="dark"><h3 class="hl"><span class="w" style="--k:0"><span>A</span></span> <span class="w" style="--k:1"><span>house</span></span> <span class="w" style="--k:2"><span>that</span></span> <span class="w" style="--k:3"><span>follows</span></span> <em><span class="w" style="--k:4"><span>the</span></span> <span class="w" style="--k:5"><span>sun</span></span></em></h3><img class="ri" src="img/p7.jpg"/><div class="st"><div class="r"><b data-n="08">08</b><p>Private villas</p></div><div class="r"><b data-n="04">04</b><p>Bedrooms in the largest</p></div><div class="r"><b data-n="450">450</b><p>m² of living space</p></div><div class="r"><b data-n="06">06</b><p>Minutes to the ocean</p></div></div></section>
+<section class="vl"><h2 class="hl"><span class="w" style="--k:0"><span>The</span></span> <span class="w" style="--k:1"><span>villas</span></span></h2><div class="vs"><img class="ri" src="img/p6.jpg" style="object-position:50% 62%"/><h5 class="r">Villa Teduh</h5><p class="r">Four bedrooms · Hillside</p></div><div class="vs"><img class="ri" src="img/p8.jpg" style="object-position:50% 55%"/><h5 class="r">Villa Batu</h5><p class="r">Three bedrooms</p></div><div class="vs"><img class="ri" src="img/p10.jpg" style="object-position:50% 60%"/><h5 class="r">Villa Kayu</h5><p class="r">Three bedrooms</p></div></section>
+<section class="mat"><p class="k r">(03) MATERIALS</p><h2 class="hl"><span class="w" style="--k:0"><span>Four</span></span> <span class="w" style="--k:1"><span>materials,</span></span> <em><span class="w" style="--k:2"><span>nothing</span></span> <span class="w" style="--k:3"><span>more</span></span></em></h2><div class="mg"><div class="mt"><img class="ri" src="img/p4.jpg"/><h5 class="r">Stone</h5></div><div class="mt"><img class="ri" src="img/p3.jpg"/><h5 class="r">Timber</h5></div><div class="mt"><img class="ri" src="img/p9.jpg"/><h5 class="r">Linen</h5></div><div class="mt"><img class="ri" src="img/p7.jpg"/><h5 class="r">Shade</h5></div></div></section>
+<section class="quote"><img class="px pxs" src="img/p2.jpg"/><h2 class="hl"><span class="w" style="--k:0"><span>Mornings</span></span> <span class="w" style="--k:1"><span>belong</span></span> <span class="w" style="--k:2"><span>to</span></span> <span class="w" style="--k:3"><span>the</span></span> <span class="w" style="--k:4"><span>light.</span></span></h2></section>
+<section class="ct"><h2 class="hl"><span class="w" style="--k:0"><span>Visit</span></span> <span class="w" style="--k:1"><span>Ombara,</span></span><br/><em><span class="w" style="--k:2"><span>by</span></span> <span class="w" style="--k:3"><span>appointment</span></span></em></h2><a class="pill lt r">Book a viewing<i><svg fill="none" height="14" stroke="currentColor" stroke-width="1.3" viewbox="0 0 16 16" width="14"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></i></a><p class="r">hello@ombaravillas.com</p></section>
+<footer><div class="big r" style="display:flex;justify-content:center"><img alt="" src="img/the-ombara.png" style="display:block;width:314px;height:auto"/></div><p class="r">© 2026 Ombara · Canggu, Bali</p></footer></div><script>
+(function(){
+var W=+document.body.dataset.w, D=+document.body.dataset.d*1000, pg=document.getElementById('pg');
+var els=[].slice.call(document.querySelectorAll('.r,.rd,.hl,.ri,.kb')), cnt=[].slice.call(document.querySelectorAll('[data-n]'));
+var pxs=[].slice.call(document.querySelectorAll('.px')), z=1, vh=800, maxY=0, tops=[], loop=-1, t0=performance.now(), told=false;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function top(e){var y=0;while(e&&e!==pg){y+=e.offsetTop;e=e.offsetParent;}return y;}
+function fit(){z=document.documentElement.clientWidth/W;vh=document.documentElement.clientHeight/z;maxY=Math.max(0,pg.offsetHeight-vh);tops=els.map(top);
+  pxs.forEach(function(p){p._t=top(p.parentNode);p._h=p.parentNode.offsetHeight;});}
+function num(e,p){var s=e.dataset.n,m=s.match(/^([\d.]+)(.*)$/);if(!m){e.textContent=s;return;}
+  var v=parseFloat(m[1]),dec=(m[1].split('.')[1]||'').length,len=m[1].split('.')[0].length,x=(v*p).toFixed(dec),ip=x.split('.')[0];
+  while(ip.length<len)ip='0'+ip;e.textContent=ip+(dec?'.'+x.split('.')[1]:'')+m[2];}
+function count(e){var s=performance.now();(function f(n){var p=Math.min(1,(n-s)/1600);num(e,1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(f);})(s);}
+function reset(){document.documentElement.classList.add('nt');els.forEach(function(e){e.classList.remove('in');});cnt.forEach(function(e){num(e,0);e._c=0;});
+  void pg.offsetHeight;document.documentElement.classList.remove('nt');}
+function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+// Défilement par paliers, comme quelqu'un qui lit : on glisse, on s'arrête, on reprend.
+var IN=3.2,MV=1.5,RS=1.7,END=2.2,FO=.75;
+function plan(){var n=Math.max(1,Math.ceil(maxY/(vh*.72)));return {n:n,step:maxY/n,len:IN+n*(MV+RS)+END+FO};}
+function frame(now){
+  var P=plan(),T=(now-t0)/1000/P.len,L=Math.floor(T),s=(T-L)*P.len,y;
+  if(L!==loop){loop=L;reset();pg.classList.remove('out');}
+  if(s<IN)y=0;else if(s<IN+P.n*(MV+RS)){var u=s-IN,i=Math.floor(u/(MV+RS)),r=u-i*(MV+RS);y=P.step*(i+(r<MV?ease(r/MV):1));}else y=maxY;
+  if(s>P.len-FO)pg.classList.add('out');
+  pg.style.transform='scale('+z+') translate3d(0,'+(-y)+'px,0)';
+  var k=0;for(var i=0;i<els.length;i++){var e=els[i];if(!e.classList.contains('in')&&tops[i]<y+vh*1.02){
+    if(!e.dataset.dl)e.style.setProperty('--dl',(Math.min(k,4)*.07)+'s');k++;e.classList.add('in');
+    var c=e.matches('[data-n]')?[e]:[].slice.call(e.querySelectorAll('[data-n]'));c.forEach(function(n){if(!n._c){n._c=1;count(n);}});}}
+  pxs.forEach(function(p){var c=(p._t+p._h/2-(y+vh/2))/vh;p.style.translate='0 '+(c*-60)+'px';});
+  if(!told){told=true;try{parent.postMessage('ombara-live','*');}catch(_){}}
+  requestAnimationFrame(frame);}
+function start(){fit();if(reduce){els.forEach(function(e){e.classList.add('in');});pg.style.transform='scale('+z+')';try{parent.postMessage('ombara-live','*');}catch(_){}return;}
+  requestAnimationFrame(frame);}
+addEventListener('resize',fit);
+if(document.readyState==='complete')start();else addEventListener('load',start);
+})();
+</script></body></html>
