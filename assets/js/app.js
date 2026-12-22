@@ -1,4 +1,4 @@
-/* VERLAINE — 6 cartes à choisir, devis qui se remplit (seul le total est chiffré), contact */
+/* VERLAINE — 6 cartes à choisir, devis qui se remplit (aucun prix affiché), contact */
 (function () {
   const O = window.OFFER, C = window.OFFER_CALC, L = window.LANG;
   const $ = s => document.querySelector(s);
@@ -26,7 +26,7 @@
   const lang = () => L.get();
   const lineName = l => C.item(l.id)[lang()].name;
 
-  /* Cartes à choisir (pas de prix ici : seul le total s'affiche) */
+  /* Cartes à choisir (pas de prix) */
   function renderList() {
     $("#list").innerHTML = O.items.map(it => {
       const n = qty[it.id] || 0, t = it[lang()];
@@ -72,12 +72,10 @@
     $("#qCount").textContent = n ? (n > 1 ? L.t("quote.nn", { n }) : L.t("quote.n1")) : "";
     $("#qLines").innerHTML = r.lines.map(l => `<li><span class="q-ok">${CHECK}</span><span>${lineName(l)}</span><button class="x" data-rm="${l.id}" aria-label="×">×</button></li>`).join("");
     $("#qEmpty").hidden = n > 0;
-    $("#qTotal").textContent = L.money(r.total);
-    const p = O.roi.villaPrice;
-    $("#qRoi").textContent = r.total ? L.t("tot.roi", { p: L.money(p), x: L.pct(r.total / p * 100) }) : L.t("tot.pay");
-    $("#mbarTotal").textContent = L.money(r.total);
+    $("#qRoi").textContent = L.t("tot.pay");
+    $("#mbarTotal").textContent = $("#qCount").textContent;   /* pas de prix : le nombre de prestations */
     $("#qWa").href = waLink(); $("#mWa").href = waLink();
-    $("#recap").innerHTML = `<div class="rc-top"><span>${L.t("contact.sel")}</span><b class="num">${L.money(r.total)}</b></div>
+    $("#recap").innerHTML = `<div class="rc-top"><span>${L.t("contact.sel")}</span></div>
       <ul>${n ? r.lines.map(l => `<li><span class="dot">${CHECK}</span>${lineName(l)}</li>`).join("") : `<li class="muted">${L.t("contact.none")}</li>`}</ul>`;
   }
   $("#qLines").addEventListener("click", e => {
@@ -88,7 +86,7 @@
   /* WhatsApp et formulaire */
   function summary(extra) {
     const r = C.total(qty);
-    const rows = [L.t("wa.intro"), ""].concat(r.lines.map(l => `• ${lineName(l)}`), ["", `${L.t("tot.label")} : ${L.money(r.total)}`]);
+    const rows = [L.t("wa.intro"), ""].concat(r.lines.map(l => `• ${lineName(l)}`));
     if (extra) rows.push("", extra);
     return rows.join("\n");
   }
@@ -100,7 +98,7 @@
     if (O.contact.formEndpoint) {
       try {
         const res = await fetch(O.contact.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ ...f, selection: summary(), total: L.money(C.total(qty).total), lang: lang(),
+          body: JSON.stringify({ ...f, selection: summary(), total: L.money(C.total(qty).total) /* pour l'équipe seulement, jamais affiché */, lang: lang(),
             _subject: `Demande de devis · ${f.name.trim()}`, _template: "table", _replyto: f.email.trim() || undefined }) });
         const out = await res.json().catch(() => ({}));
         if (!res.ok || String(out.success) === "false") throw 0;

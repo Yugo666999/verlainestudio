@@ -5,11 +5,11 @@ window.I18N = {
     "nav.work": "Projects", "nav.how": "Why us", "nav.contact": "Contact", "nav.cta": "Get a quote",
 
     "hero.h1": "Sell higher and faster",
-    "hero.lead": "Choose what you need. Your quote updates instantly.",
+    "hero.lead": "Choose what you need. We send you your quote.",
 
     "list.h": "What do you need?", "list.hint": "Everything is included in each block", "list.more": "What's included",
     "quote.h": "Your quote", "quote.n1": "1 service", "quote.nn": "{n} services",
-    "quote.empty": "Choose what you need on the left. The price adds up here.",
+    "quote.empty": "Choose what you need on the left. Your selection shows here.",
     "tot.label": "Total", "tot.btn": "Get my quote", "tot.wa": "Ask on WhatsApp",
     "tot.roi": "Pays for itself if you sell one {p} villa just {x} higher.",
     "tot.pay": "50% to start, 50% on delivery.",
@@ -105,11 +105,11 @@ window.I18N = {
     "nav.work": "Projets", "nav.how": "Pourquoi nous", "nav.contact": "Contact", "nav.cta": "Devis",
 
     "hero.h1": "Vendez plus cher et plus vite",
-    "hero.lead": "Choisissez ce dont vous avez besoin. Votre devis se calcule tout de suite.",
+    "hero.lead": "Choisissez ce dont vous avez besoin. On vous envoie votre devis.",
 
     "list.h": "De quoi avez-vous besoin ?", "list.hint": "Tout est compris dans chaque bloc", "list.more": "Ce qui est compris",
     "quote.h": "Votre devis", "quote.n1": "1 prestation", "quote.nn": "{n} prestations",
-    "quote.empty": "Choisissez à gauche ce dont vous avez besoin. Le prix s'ajoute ici.",
+    "quote.empty": "Choisissez à gauche ce dont vous avez besoin. Votre sélection s'affiche ici.",
     "tot.label": "Total", "tot.btn": "Recevoir mon devis", "tot.wa": "Demander sur WhatsApp",
     "tot.roi": "Remboursé si vous vendez une villa à {p} seulement {x} plus cher.",
     "tot.pay": "50 % au démarrage, 50 % à la livraison.",

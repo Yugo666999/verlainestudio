@@ -87,7 +87,7 @@ h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -.025e
 .hero-box::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,10,.55) 0%, rgba(10,10,10,.25) 35%, rgba(10,10,10,.35) 100%); }
 .hero-box > * { position: relative; }
 .hero-top { color: #fff; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px 40px; flex-wrap: wrap; margin-bottom: 22px; }
-.lead { font-size: 18px; font-weight: 300; color: rgba(255,255,255,.88); max-width: 26em; }
+.lead { font-size: 18px; font-weight: 300; color: rgba(255,255,255,.88); max-width: 26em; text-wrap: balance; }
 .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
 .cfg { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 14px; align-items: start; }
 
