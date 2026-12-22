@@ -72,7 +72,6 @@
     $("#qCount").textContent = n ? (n > 1 ? L.t("quote.nn", { n }) : L.t("quote.n1")) : "";
     $("#qLines").innerHTML = r.lines.map(l => `<li><span class="q-ok">${CHECK}</span><span>${lineName(l)}</span><button class="x" data-rm="${l.id}" aria-label="×">×</button></li>`).join("");
     $("#qEmpty").hidden = n > 0;
-    $("#qRoi").textContent = L.t("tot.pay");
     $("#mbarTotal").textContent = $("#qCount").textContent;   /* pas de prix : le nombre de prestations */
     $("#qWa").href = waLink(); $("#mWa").href = waLink();
     $("#recap").innerHTML = `<div class="rc-top"><span>${L.t("contact.sel")}</span></div>
