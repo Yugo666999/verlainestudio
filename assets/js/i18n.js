@@ -4,8 +4,8 @@ window.I18N = {
     "meta.title": "Verlaine · Sell your villas for more",
     "nav.work": "Projects", "nav.how": "Why us", "nav.contact": "Contact", "nav.cta": "Get a quote",
 
-    "hero.h1": "Sell higher and faster",
-    "hero.lead": "Choose what you need. We send you your quote.",
+    "hero.h1": "Sell higher and faster, with great design.",
+    "hero.lead": "Villas with a strong brand sell for up to 10 to 15% more.",
 
     "list.h": "What do you need?", "list.hint": "Everything is included in each block", "list.more": "What's included",
     "quote.h": "Your quote", "quote.n1": "1 service", "quote.nn": "{n} services",
@@ -104,8 +104,8 @@ window.I18N = {
     "meta.title": "Verlaine · Vendez vos villas plus cher",
     "nav.work": "Projets", "nav.how": "Pourquoi nous", "nav.contact": "Contact", "nav.cta": "Devis",
 
-    "hero.h1": "Vendez plus cher et plus vite",
-    "hero.lead": "Choisissez ce dont vous avez besoin. On vous envoie votre devis.",
+    "hero.h1": "Vendez plus cher et plus vite, grâce au design.",
+    "hero.lead": "Une villa avec une vraie image se vend jusqu'à 10 à 15 % plus cher.",
 
     "list.h": "De quoi avez-vous besoin ?", "list.hint": "Tout est compris dans chaque bloc", "list.more": "Ce qui est compris",
     "quote.h": "Votre devis", "quote.n1": "1 prestation", "quote.nn": "{n} prestations",
