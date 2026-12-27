@@ -234,8 +234,8 @@ window.I18N = {
 };
 
 window.LANG = (function () {
-  const KEY = "vl-lang";
-  let cur = localStorage.getItem(KEY) || ((navigator.language || "en").toLowerCase().startsWith("fr") ? "fr" : "en");
+  const KEY = "vl-lang-2";
+  let cur = localStorage.getItem(KEY) || "en";
   const listeners = [];
   function t(k, vars) {
     let s = (window.I18N[cur] && window.I18N[cur][k]) ?? window.I18N.en[k] ?? k;
