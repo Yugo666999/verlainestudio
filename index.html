@@ -1,21 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Le texte anglais est écrit ici pour Google, mais c'est assets/js/i18n.js qui commande à l'écran : pour changer une phrase, la changer dans les deux. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title data-i18n-title="meta.title">Verlaine · Sell your villas for more</title>
-<meta name="description" content="High-end branding, 3D, websites and brochures for villa developers in Bali and Asia.">
+<title data-i18n-title="meta.title">Verlaine · Branding studio for villa developers in Bali</title>
+<meta name="description" content="Verlaine is a French creative studio for villa developers in Bali, Lombok and Asia. Brand, 3D images, website and brochures, so your project looks worth its price.">
 <meta name="theme-color" content="#f3f1ec">
 <link rel="icon" href="assets/img/favicon.svg">
 <link rel="canonical" href="https://verlainestudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://verlainestudio.com/">
-<meta property="og:title" content="Verlaine · Sell your villas for more">
-<meta property="og:description" content="High-end branding, 3D, websites and brochures for villa developers in Bali and Asia.">
+<meta property="og:site_name" content="Verlaine">
+<meta property="og:title" content="Verlaine · Branding studio for villa developers in Bali">
+<meta property="og:description" content="Verlaine is a French creative studio for villa developers in Bali, Lombok and Asia. Brand, 3D images, website and brochures, so your project looks worth its price.">
 <meta property="og:image" content="https://verlainestudio.com/assets/img/ph/work-lav.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://verlainestudio.com/#site",
+   "url": "https://verlainestudio.com/",
+   "name": "Verlaine",
+   "alternateName": "Verlaine Studio",
+   "inLanguage": [
+    "en",
+    "fr"
+   ],
+   "publisher": {
+    "@id": "https://verlainestudio.com/#studio"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://verlainestudio.com/#studio",
+   "name": "Verlaine",
+   "alternateName": [
+    "Verlaine Studio",
+    "Verlaine Villas"
+   ],
+   "url": "https://verlainestudio.com/",
+   "logo": "https://verlainestudio.com/assets/img/logo-verlaine.png",
+   "description": "French creative studio for villa developers: brand, 3D images, websites and sales documents.",
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Bali, Indonesia"
+    },
+    {
+     "@type": "Place",
+     "name": "Lombok, Indonesia"
+    },
+    {
+     "@type": "Place",
+     "name": "Asia"
+    }
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "url": "https://wa.me/84377906307",
+    "availableLanguage": [
+     "en",
+     "fr"
+    ]
+   }
+  }
+ ]
+}
+</script>
 <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("mv");</script>
-<link rel="stylesheet" href="assets/css/site.css?v=off11">
+<link rel="stylesheet" href="assets/css/site.css?v=off12">
 </head>
 <body>
 
@@ -25,22 +83,22 @@
     <div class="head-l">
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
       <nav class="nav">
-        <a href="#work" data-i18n="nav.work"></a>
-        <a href="#how" data-i18n="nav.how"></a>
-        <a href="#devis" data-open data-i18n="nav.contact"></a>
+        <a href="#work" data-i18n="nav.work">Projects</a>
+        <a href="#how" data-i18n="nav.how">Why us</a>
+        <a href="#devis" data-open data-i18n="nav.contact">Contact</a>
       </nav>
     </div>
     <a href="#top" class="logo head-logo" aria-label="Verlaine"><i aria-hidden="true"></i><span class="logo-t">Verlaine</span></a>
     <div class="head-r">
       <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
-      <a href="#devis" data-open class="btn btn-sm"><span data-i18n="nav.cta"></span><i class="arr" data-icon="arrow"></i></a>
+      <a href="#devis" data-open class="btn btn-sm"><span data-i18n="nav.cta">Get a quote</span><i class="arr" data-icon="arrow"></i></a>
     </div>
   </div>
   <nav class="mnav" id="mnav" aria-label="Menu">
     <div class="wrap">
-      <a href="#work" data-i18n="nav.work"></a>
-      <a href="#how" data-i18n="nav.how"></a>
-      <a href="#devis" data-open data-i18n="nav.contact"></a>
+      <a href="#work" data-i18n="nav.work">Projects</a>
+      <a href="#how" data-i18n="nav.how">Why us</a>
+      <a href="#devis" data-open data-i18n="nav.contact">Contact</a>
       <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
     </div>
   </nav>
@@ -52,40 +110,40 @@
 <section class="hx" id="hero">
   <div class="hx-bg" aria-hidden="true"><img src="assets/img/ph/hero-bw.jpg" alt="" fetchpriority="high"></div>
   <div class="wrap hx-in">
-    <h1 data-i18n="hero.h1"></h1>
-    <p class="lead" data-i18n="hero.lead"></p>
-    <a class="btn hx-btn" href="#devis" data-open><span data-i18n="tot.btn"></span><i class="arr" data-icon="arrow"></i></a>
+    <h1 data-i18n="hero.h1">Sell higher and faster,<br>with great design.</h1>
+    <p class="lead" data-i18n="hero.lead">Villas with a strong brand sell for up to 10 to 15% more.</p>
+    <a class="btn hx-btn" href="#devis" data-open><span data-i18n="tot.btn">Get my quote</span><i class="arr" data-icon="arrow"></i></a>
   </div>
 </section>
 
 <!-- 2. Avant / après : un projet fictif (Ombara), une ligne à faire glisser -->
 <section class="wrap sec" id="ba">
   <div class="sec-head">
-    <div><p class="eyebrow" data-i18n="ba.eyebrow"></p><h2 data-i18n="ba.h2"></h2></div>
-    <p class="sec-sub" data-i18n="ba.sub"></p>
+    <div><p class="eyebrow" data-i18n="ba.eyebrow">Before / After</p><h2 data-i18n="ba.h2">The same villas, another league</h2></div>
+    <p class="sec-sub" data-i18n="ba.sub">Drag the line. On the left, an off-plan project presented the way you see everywhere. On the right, the same project by Verlaine.</p>
   </div>
-  <div class="ba-keys"><span data-i18n="ba.before"></span><span data-i18n="ba.after"></span></div>
+  <div class="ba-keys"><span data-i18n="ba.before">Before</span><span data-i18n="ba.after">After</span></div>
   <div class="ba" id="baBox" style="--x:50%">
     <div class="ba-l ba-before">
       <div class="ba-g">
-        <figure class="t t-a t-web"><span class="t-bar"><i></i><i></i><i></i><b>ombaravillas.com</b></span><span class="t-scr"><img src="assets/img/ba/ba-site.jpg" alt="" loading="lazy" style="--d:36s"></span><figcaption data-i18n="ba.web"></figcaption></figure>
-        <figure class="t t-b t-logo"><img src="assets/img/ba/ba-logo.jpg" alt="" loading="lazy"><figcaption data-i18n="ba.logo"></figcaption></figure>
-        <figure class="t t-c t-mob"><span class="t-phone"><img src="assets/img/ba/ba-mob.jpg" alt="" loading="lazy" style="--d:32s"></span><figcaption data-i18n="ba.mob"></figcaption></figure>
-        <figure class="t t-d t-ig"><span class="t-scr"><img src="assets/img/ba/ba-ig.jpg" alt="" loading="lazy" style="--d:24s"></span><figcaption data-i18n="ba.social"></figcaption></figure>
-        <figure class="t t-e t-fade" style="--o:0s"><img src="assets/img/ba/ba-pool.jpg" alt="" loading="lazy"><img src="assets/img/ba/ba-house.jpg" alt="" loading="lazy"><img src="assets/img/ba/ba-sunset.jpg" alt="" loading="lazy" style="object-position:70% 50%"><figcaption data-i18n="ba.r"></figcaption></figure>
-        <figure class="t t-f t-fade" style="--o:-1.4s"><img src="assets/img/ba/ba-int.jpg" alt="" loading="lazy"><img src="assets/img/ba/ba-resort.jpg" alt="" loading="lazy" style="object-position:30% 50%"><img src="assets/img/ba/ba-int.jpg" alt="" loading="lazy" style="object-position:85% 50%"><figcaption data-i18n="ba.r"></figcaption></figure>
-        <figure class="t t-g t-deck"><span class="dk"><img src="assets/img/ba/ba-deck.jpg?v=1" alt="" loading="lazy"></span><figcaption data-i18n="ba.deck"></figcaption></figure>
+        <figure class="t t-a t-web"><span class="t-bar"><i></i><i></i><i></i><b>ombaravillas.com</b></span><span class="t-scr"><img src="assets/img/ba/ba-site.jpg" alt="" loading="lazy" style="--d:36s"></span><figcaption data-i18n="ba.web">Website</figcaption></figure>
+        <figure class="t t-b t-logo"><img src="assets/img/ba/ba-logo.jpg" alt="" loading="lazy"><figcaption data-i18n="ba.logo">Logo</figcaption></figure>
+        <figure class="t t-c t-mob"><span class="t-phone"><img src="assets/img/ba/ba-mob.jpg" alt="" loading="lazy" style="--d:32s"></span><figcaption data-i18n="ba.mob">Mobile site</figcaption></figure>
+        <figure class="t t-d t-ig"><span class="t-scr"><img src="assets/img/ba/ba-ig.jpg" alt="" loading="lazy" style="--d:24s"></span><figcaption data-i18n="ba.social">Instagram</figcaption></figure>
+        <figure class="t t-e t-fade" style="--o:0s"><img src="assets/img/ba/ba-pool.jpg" alt="" loading="lazy"><img src="assets/img/ba/ba-house.jpg" alt="" loading="lazy"><img src="assets/img/ba/ba-sunset.jpg" alt="" loading="lazy" style="object-position:70% 50%"><figcaption data-i18n="ba.r">3D render</figcaption></figure>
+        <figure class="t t-f t-fade" style="--o:-1.4s"><img src="assets/img/ba/ba-int.jpg" alt="" loading="lazy"><img src="assets/img/ba/ba-resort.jpg" alt="" loading="lazy" style="object-position:30% 50%"><img src="assets/img/ba/ba-int.jpg" alt="" loading="lazy" style="object-position:85% 50%"><figcaption data-i18n="ba.r">3D render</figcaption></figure>
+        <figure class="t t-g t-deck"><span class="dk"><img src="assets/img/ba/ba-deck.jpg?v=1" alt="" loading="lazy"></span><figcaption data-i18n="ba.deck">Deck</figcaption></figure>
       </div>
     </div>
     <div class="ba-l ba-after" aria-hidden="true">
       <div class="ba-g">
-        <figure class="t t-a t-web"><span class="t-bar"><i></i><i></i><i></i><b>ombaravillas.com</b></span><span class="t-scr"><img src="assets/img/ba/ap-site.jpg?v=4" alt="" loading="lazy" style="--d:40s"><iframe class="ba-live" src="assets/ba/site.html?v=2" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><figcaption data-i18n="ba.web"></figcaption></figure>
-        <figure class="t t-b t-logo"><img src="assets/img/ba/ap-logo.jpg?v=7" alt="" loading="lazy"><figcaption data-i18n="ba.logo"></figcaption></figure>
-        <figure class="t t-c t-mob"><span class="t-phone"><img src="assets/img/ba/ap-mob.jpg?v=3" alt="" loading="lazy" style="--d:34s"><iframe class="ba-live" src="assets/ba/mob.html?v=1" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><figcaption data-i18n="ba.mob"></figcaption></figure>
-        <figure class="t t-d t-ig"><span class="t-scr"><img src="assets/img/ba/ap-ig.jpg?v=4" alt="" loading="lazy" style="--d:26s"></span><figcaption data-i18n="ba.social"></figcaption></figure>
-        <figure class="t t-e t-fade" style="--o:-.7s"><img src="assets/img/ba/ap-5.jpg" alt="" loading="lazy" style="object-position:50% 72%"><img src="assets/img/ba/ap-6.jpg" alt="" loading="lazy" style="object-position:50% 62%"><img src="assets/img/ba/ap-7.jpg" alt="" loading="lazy" style="object-position:50% 56%"><figcaption data-i18n="ba.vis"></figcaption></figure>
-        <figure class="t t-f t-fade" style="--o:-2.1s"><img src="assets/img/ba/ap-9.jpg" alt="" loading="lazy" style="object-position:50% 58%"><img src="assets/img/ba/ap-10.jpg" alt="" loading="lazy" style="object-position:50% 62%"><img src="assets/img/ba/ap-8.jpg" alt="" loading="lazy" style="object-position:50% 55%"><figcaption data-i18n="ba.vis"></figcaption></figure>
-        <figure class="t t-g t-deck"><span class="dk"><img src="assets/img/ba/ap-deck.jpg?v=6" alt="" loading="lazy"></span><figcaption data-i18n="ba.deck"></figcaption></figure>
+        <figure class="t t-a t-web"><span class="t-bar"><i></i><i></i><i></i><b>ombaravillas.com</b></span><span class="t-scr"><img src="assets/img/ba/ap-site.jpg?v=4" alt="" loading="lazy" style="--d:40s"><iframe class="ba-live" src="assets/ba/site.html?v=2" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><figcaption data-i18n="ba.web">Website</figcaption></figure>
+        <figure class="t t-b t-logo"><img src="assets/img/ba/ap-logo.jpg?v=7" alt="" loading="lazy"><figcaption data-i18n="ba.logo">Logo</figcaption></figure>
+        <figure class="t t-c t-mob"><span class="t-phone"><img src="assets/img/ba/ap-mob.jpg?v=3" alt="" loading="lazy" style="--d:34s"><iframe class="ba-live" src="assets/ba/mob.html?v=1" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><figcaption data-i18n="ba.mob">Mobile site</figcaption></figure>
+        <figure class="t t-d t-ig"><span class="t-scr"><img src="assets/img/ba/ap-ig.jpg?v=4" alt="" loading="lazy" style="--d:26s"></span><figcaption data-i18n="ba.social">Instagram</figcaption></figure>
+        <figure class="t t-e t-fade" style="--o:-.7s"><img src="assets/img/ba/ap-5.jpg" alt="" loading="lazy" style="object-position:50% 72%"><img src="assets/img/ba/ap-6.jpg" alt="" loading="lazy" style="object-position:50% 62%"><img src="assets/img/ba/ap-7.jpg" alt="" loading="lazy" style="object-position:50% 56%"><figcaption data-i18n="ba.vis">Visual</figcaption></figure>
+        <figure class="t t-f t-fade" style="--o:-2.1s"><img src="assets/img/ba/ap-9.jpg" alt="" loading="lazy" style="object-position:50% 58%"><img src="assets/img/ba/ap-10.jpg" alt="" loading="lazy" style="object-position:50% 62%"><img src="assets/img/ba/ap-8.jpg" alt="" loading="lazy" style="object-position:50% 55%"><figcaption data-i18n="ba.vis">Visual</figcaption></figure>
+        <figure class="t t-g t-deck"><span class="dk"><img src="assets/img/ba/ap-deck.jpg?v=6" alt="" loading="lazy"></span><figcaption data-i18n="ba.deck">Deck</figcaption></figure>
       </div>
     </div>
     <input class="ba-range" type="range" min="2" max="98" value="50" step="1" data-i18n-aria="ba.drag">
@@ -96,36 +154,36 @@
 <!-- 3. Les trois offres : The Launch, The Upgrade, The Partnership -->
 <section class="wrap sec" id="offres">
   <div class="sec-head">
-    <div><p class="eyebrow" data-i18n="off.eyebrow"></p><h2 data-i18n="off.h2"></h2></div>
-    <p class="sec-sub" data-i18n="off.sub"></p>
+    <div><p class="eyebrow" data-i18n="off.eyebrow">Our offers</p><h2 data-i18n="off.h2">Three ways to work with us</h2></div>
+    <p class="sec-sub" data-i18n="off.sub">The same high-end image in all three. What changes is where your project stands, and how you pay.</p>
   </div>
   <div class="off">
     <article class="off-c">
       <div class="off-img"><img src="assets/img/ph/off-launch.jpg?v=1" alt="" loading="lazy" style="object-position:34% 50%"></div>
-      <p class="off-for" data-i18n="off.1.for"></p>
+      <p class="off-for" data-i18n="off.1.for">For off-plan projects</p>
       <h3>The Launch</h3>
-      <p class="off-t" data-i18n="off.1.t"></p>
-      <p class="off-d" data-i18n="off.1.d"></p>
-      <p class="off-pay"><span data-i18n="off.pay"></span><b data-i18n="off.1.pay"></b></p>
-      <a class="btn" href="#devis" data-open data-msg="off.1.msg"><span data-i18n="off.1.btn"></span><i class="arr" data-icon="arrow"></i></a>
+      <p class="off-t" data-i18n="off.1.t">A high-end brand, before the first stone.</p>
+      <p class="off-d" data-i18n="off.1.d">We create the whole image of your project, from its name to the last visual, so that everything is ready the day sales open.</p>
+      <p class="off-pay"><span data-i18n="off.pay">How you pay</span><b data-i18n="off.1.pay">A fixed price, agreed before we start.</b></p>
+      <a class="btn" href="#devis" data-open data-msg="off.1.msg"><span data-i18n="off.1.btn">Talk about my launch</span><i class="arr" data-icon="arrow"></i></a>
     </article>
     <article class="off-c">
       <div class="off-img"><span class="off-half"><img src="assets/img/ph/off-before.jpg?v=1" alt="" loading="lazy" style="object-position:38% 50%"></span><span class="off-half"><img src="assets/img/ph/off-after.jpg?v=1" alt="" loading="lazy" style="object-position:60% 78%"></span></div>
-      <p class="off-for" data-i18n="off.2.for"></p>
+      <p class="off-for" data-i18n="off.2.for">For villas already on sale</p>
       <h3>The Upgrade</h3>
-      <p class="off-t" data-i18n="off.2.t"></p>
-      <p class="off-d" data-i18n="off.2.d"></p>
-      <p class="off-pay"><span data-i18n="off.pay"></span><b data-i18n="off.2.pay"></b></p>
-      <a class="btn" href="#devis" data-open data-msg="off.2.msg"><span data-i18n="off.2.btn"></span><i class="arr" data-icon="arrow"></i></a>
+      <p class="off-t" data-i18n="off.2.t">The image your villas deserve.</p>
+      <p class="off-d" data-i18n="off.2.d">We rethink the whole image around the villas you already have, so that it matches the quality of what you built.</p>
+      <p class="off-pay"><span data-i18n="off.pay">How you pay</span><b data-i18n="off.2.pay">A fixed price, agreed before we start.</b></p>
+      <a class="btn" href="#devis" data-open data-msg="off.2.msg"><span data-i18n="off.2.btn">Talk about my villas</span><i class="arr" data-icon="arrow"></i></a>
     </article>
     <article class="off-c off-dark">
       <div class="off-img"><img src="assets/img/ph/off-partner.jpg?v=2" alt="" loading="lazy" style="object-position:50% 50%"></div>
-      <p class="off-for" data-i18n="off.3.for"></p>
+      <p class="off-for" data-i18n="off.3.for">For selected projects</p>
       <h3>The Partnership</h3>
-      <p class="off-t" data-i18n="off.3.t"></p>
-      <p class="off-d" data-i18n="off.3.d"></p>
-      <p class="off-pay"><span data-i18n="off.pay"></span><b data-i18n="off.3.pay"></b></p>
-      <a class="btn" href="#devis" data-open data-msg="off.3.msg"><span data-i18n="off.3.btn"></span><i class="arr" data-icon="arrow"></i></a>
+      <p class="off-t" data-i18n="off.3.t">We put our work into your project.</p>
+      <p class="off-d" data-i18n="off.3.d">Everything is included, social media too, with nothing to pay upfront. We choose projects we believe in, and agree the terms in writing, case by case.</p>
+      <p class="off-pay"><span data-i18n="off.pay">How you pay</span><b data-i18n="off.3.pay">Only when a villa sells.</b></p>
+      <a class="btn" href="#devis" data-open data-msg="off.3.msg"><span data-i18n="off.3.btn">Present my project</span><i class="arr" data-icon="arrow"></i></a>
     </article>
   </div>
 </section>
@@ -133,22 +191,29 @@
 <!-- 4. À la carte : liste à cocher + devis, pour les projets qui ne rentrent dans aucune des trois offres -->
 <section class="wrap sec" id="offer">
   <div class="sec-head">
-    <div><p class="eyebrow" data-i18n="list.eyebrow"></p><h2 data-i18n="list.h2"></h2></div>
-    <p class="sec-sub" data-i18n="list.sub"></p>
+    <div><p class="eyebrow" data-i18n="list.eyebrow">À la carte</p><h2 data-i18n="list.h2">Need something else?</h2></div>
+    <p class="sec-sub" data-i18n="list.sub">If none of the three offers fits your project, choose what you need and we send you a quote.</p>
   </div>
   <div class="hero-box">
     <div class="cfg">
       <div class="list">
-        <div class="list-head"><b data-i18n="list.h"></b><span class="muted" data-i18n="list.hint"></span></div>
-        <div class="svcs" id="list"></div>
+        <div class="list-head"><b data-i18n="list.h">What do you need?</b><span class="muted" data-i18n="list.hint">Everything is included in each block</span></div>
+        <div class="svcs" id="list">
+          <div class="svc ic-host" data-id="identity"><div class="svc-main"><span class="svc-ico" data-i="spark"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="a-spin" d="M11 4.5c.6 3.6 2.4 5.4 6 6-3.6.6-5.4 2.4-6 6-.6-3.6-2.4-5.4-6-6 3.6-.6 5.4-2.4 6-6z"/><path class="a-twinkle" d="M18 3.5v3M16.5 5h3"/></svg></span><span class="svc-txt"><b>Your brand identity</b><span>Unique, memorable and instantly recognisable.</span></span></div><ul class="svc-inc"><li>Brand name creation (if needed)</li><li>Main logo and professional variations</li><li>Colour palette and type system</li><li>Visual world and art direction</li><li>Professional Brand Book (PDF)</li><li>Visual direction for your photos and content</li><li>Ready-to-use Instagram templates</li></ul></div>
+          <div class="svc ic-host" data-id="visuals"><div class="svc-main"><span class="svc-ico" data-i="cube"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g class="a-hop"><path d="M10.6 3.5a2.8 2.8 0 0 1 2.8 0l5.2 3c.9.5 1.4 1.4 1.4 2.4v6.2c0 1-.5 1.9-1.4 2.4l-5.2 3a2.8 2.8 0 0 1-2.8 0l-5.2-3A2.8 2.8 0 0 1 4 15.1V8.9c0-1 .5-1.9 1.4-2.4z"/><path class="a-draw" pathLength="1" d="M4.5 7.6 12 12l7.5-4.4M12 12v8.6"/></g></svg></span><span class="svc-txt"><b>Plans & 3D images</b><span>Realistic images of your villas before they are built.</span></span></div><ul class="svc-inc"><li>Floor plans, nicely laid out</li><li>Exterior 3D images, true to life</li><li>Interior 3D images buyers can see themselves in</li><li>For one villa model</li></ul></div>
+          <div class="svc ic-host" data-id="film"><div class="svc-main"><span class="svc-ico" data-i="play"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g class="a-hop"><rect x="3.5" y="3.5" width="17" height="17" rx="5.5"/><path class="a-pause" d="M10 9.2v5.6M14 9.2v5.6"/><path class="a-tri" d="M10 9.3v5.4c0 .6.6.9 1.1.6l4.2-2.7c.5-.3.5-1 0-1.3l-4.2-2.6c-.5-.3-1.1 0-1.1.6z"/></g></svg></span><span class="svc-txt"><b>3D video</b><span>A filmed tour of the villa, as if it were already built.</span></span></div><ul class="svc-inc"><li>Cinematic video, inside and out</li><li>Website and Instagram formats</li></ul></div>
+          <div class="svc ic-host" data-id="website"><div class="svc-main"><span class="svc-ico" data-i="screen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="4"/><path d="M3 9h18"/><path class="dot-s a-blink" d="M6.3 6.8h.01M8.8 6.8h.01"/><path class="a-draw" pathLength="1" d="M7 13h5"/><path class="a-draw a-late" pathLength="1" d="M7 16h9"/></svg></span><span class="svc-txt"><b>Website</b><span>A site to present and sell your villas.</span></span></div><ul class="svc-inc"><li>Custom design, in your brand style</li><li>One page per villa</li><li>In the languages your buyers speak</li><li>WhatsApp button and contact form</li><li>Ready to go online</li></ul></div>
+          <div class="svc ic-host" data-id="sales"><div class="svc-main"><span class="svc-ico" data-i="doc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g class="a-tilt"><path d="M14 3H8.5A3.5 3.5 0 0 0 5 6.5v11A3.5 3.5 0 0 0 8.5 21h7a3.5 3.5 0 0 0 3.5-3.5V8z"/><path d="M14 3v3.5A1.5 1.5 0 0 0 15.5 8H19"/><path class="a-draw" pathLength="1" d="M9 13h6"/><path class="a-draw a-late" pathLength="1" d="M9 16.5h4"/></g></svg></span><span class="svc-txt"><b>Sales documents</b><span>A brochure for buyers and a presentation for investors.</span></span></div><ul class="svc-inc"><li>Buyer brochure (PDF)</li><li>Investor presentation (PDF)</li><li>Plans, images and prices laid out</li></ul></div>
+          <div class="svc ic-host" data-id="social"><div class="svc-main"><span class="svc-ico" data-i="chat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.8c4.6 0 8.2 3.2 8.2 7.3s-3.6 7.3-8.2 7.3c-1 0-1.9-.1-2.8-.4l-3.7 1.9c-.5.3-1.1-.2-.9-.8l.8-2.6c-1.6-1.3-2.6-3.2-2.6-5.4 0-4.1 3.6-7.3 8.2-7.3z"/><path class="dot-s a-dot a-d1" d="M8.6 11.1h.01"/><path class="dot-s a-dot a-d2" d="M12 11.1h.01"/><path class="dot-s a-dot a-d3" d="M15.4 11.1h.01"/></svg></span><span class="svc-txt"><b>Social media</b><span>We post for you, every month.</span></span></div><ul class="svc-inc"><li>Posts that showcase your villas</li><li>Stories</li><li>Texts and visuals in your brand style</li></ul></div>
+        </div>
       </div>
       <aside class="quote" id="quote">
-        <div class="q-head"><b data-i18n="quote.h"></b><span class="muted" id="qCount"></span></div>
+        <div class="q-head"><b data-i18n="quote.h">Your quote</b><span class="muted" id="qCount"></span></div>
         <ul class="q-lines" id="qLines"></ul>
-        <p class="q-empty" id="qEmpty" data-i18n="quote.empty"></p>
+        <p class="q-empty" id="qEmpty" data-i18n="quote.empty">Choose what you need. Your selection shows here.</p>
         <div class="q-foot">
-          <a class="btn" href="#devis" data-open><span data-i18n="tot.btn"></span><i class="arr" data-icon="arrow"></i></a>
-          <a class="q-wa" id="qWa" href="#" target="_blank" rel="noopener" data-i18n="tot.wa"></a>
+          <a class="btn" href="#devis" data-open><span data-i18n="tot.btn">Get my quote</span><i class="arr" data-icon="arrow"></i></a>
+          <a class="q-wa" id="qWa" href="#" target="_blank" rel="noopener" data-i18n="tot.wa">Ask on WhatsApp</a>
         </div>
       </aside>
     </div>
@@ -159,24 +224,24 @@
 <!-- 4. Projets -->
 <section class="wrap sec" id="work">
   <div class="sec-head">
-    <div><p class="eyebrow" data-i18n="work.eyebrow"></p><h2 data-i18n="work.h2"></h2></div>
+    <div><p class="eyebrow" data-i18n="work.eyebrow">Projects</p><h2 data-i18n="work.h2">Recent work</h2></div>
     <div class="sec-act">
-      <a class="link" href="#devis" data-open><span data-i18n="work.all"></span><i class="link-arr" data-icon="arrow"></i></a>
+      <a class="link" href="#devis" data-open><span data-i18n="work.all">Write to us</span><i class="link-arr" data-icon="arrow"></i></a>
       <div class="rail-nav"><button class="prev" type="button" data-rail="-1" aria-label="Previous" data-i18n-aria="ui.prev"><i data-icon="arrow"></i></button><button type="button" data-rail="1" aria-label="Next" data-i18n-aria="ui.next"><i data-icon="arrow"></i></button></div>
     </div>
   </div>
   <div class="rail" id="rail">
-    <article class="card" data-proj="lavender" role="button" tabindex="0">
-      <div class="img"><img src="assets/img/ph/work-lav.jpg?v=2" alt="Lavender" loading="lazy"><span class="tag" data-i18n="work.client"></span></div>
-      <div class="card-b"><div><b>Lavender</b><span>Kuta, Lombok</span><small data-i18n="work.lav.tags"></small></div><i class="arr-c" data-icon="arrow"></i></div>
+    <a class="card" href="work/lavender/" data-proj="lavender">
+      <div class="img"><img src="assets/img/ph/work-lav.jpg?v=2" alt="Lavender emblem carved in stone, villa branding in Kuta, Lombok" loading="lazy"><span class="tag" data-i18n="work.client">Client project</span></div>
+      <div class="card-b"><div><b>Lavender</b><span>Kuta, Lombok</span><small data-i18n="work.lav.tags">Brand · 3D · Social · Website</small></div><i class="arr-c" data-icon="arrow"></i></div>
+    </a>
+    <article class="card card-preview" aria-disabled="true">
+      <div class="img"><img src="assets/img/ph/work-sable.jpg?v=2" alt="" loading="lazy"><span class="tag" data-i18n="work.concept">Concept study</span></div>
+      <div class="card-b"><div><b>Maison Sable</b><span>Uluwatu, Bali</span><small data-i18n="work.c.tags">Brand · 3D · Website</small></div><i class="arr-c" data-icon="arrow"></i></div>
     </article>
     <article class="card card-preview" aria-disabled="true">
-      <div class="img"><img src="assets/img/ph/work-sable.jpg?v=2" alt="" loading="lazy"><span class="tag" data-i18n="work.concept"></span></div>
-      <div class="card-b"><div><b>Maison Sable</b><span>Uluwatu, Bali</span><small data-i18n="work.c.tags"></small></div><i class="arr-c" data-icon="arrow"></i></div>
-    </article>
-    <article class="card card-preview" aria-disabled="true">
-      <div class="img"><img src="assets/img/ph/work-terrasses.jpg?v=2" alt="" loading="lazy"><span class="tag" data-i18n="work.concept"></span></div>
-      <div class="card-b"><div><b>Les Terrasses</b><span>Ubud, Bali</span><small data-i18n="work.c.tags"></small></div><i class="arr-c" data-icon="arrow"></i></div>
+      <div class="img"><img src="assets/img/ph/work-terrasses.jpg?v=2" alt="" loading="lazy"><span class="tag" data-i18n="work.concept">Concept study</span></div>
+      <div class="card-b"><div><b>Les Terrasses</b><span>Ubud, Bali</span><small data-i18n="work.c.tags">Brand · 3D · Website</small></div><i class="arr-c" data-icon="arrow"></i></div>
     </article>
   </div>
 </section>
@@ -184,16 +249,16 @@
 <!-- 5. Méthode -->
 <section class="wrap sec" id="how">
   <div class="sec-head why-head">
-    <div><p class="eyebrow" data-i18n="why.eyebrow"></p><h2 data-i18n="why.h2"></h2></div>
-    <p class="sec-sub" data-i18n="why.lead"></p>
+    <div><p class="eyebrow" data-i18n="why.eyebrow">Why it matters</p><h2 data-i18n="why.h2">Today, buyers choose<br>an image first.</h2></div>
+    <p class="sec-sub" data-i18n="why.lead">Your buyers are often far away. Before any visit, they see your website, your images, your brochure. That is where they decide. Without a strong image, even a beautiful villa sells slowly.</p>
   </div>
   <div class="why-grid">
     <figure class="why-img"><img src="assets/img/ph/how.jpg?v=2" alt="" loading="lazy"></figure>
     <div class="why">
-      <div class="why-it ic-host"><span class="why-ico" data-icon="bolt"></span><b data-i18n="why.1.t"></b><p data-i18n="why.1.d"></p></div>
-      <div class="why-it ic-host"><span class="why-ico" data-icon="trend"></span><b data-i18n="why.2.t"></b><p data-i18n="why.2.d"></p></div>
-      <div class="why-it ic-host"><span class="why-ico" data-icon="shield"></span><b data-i18n="why.3.t"></b><p data-i18n="why.3.d"></p></div>
-      <div class="why-it ic-host"><span class="why-ico" data-icon="star"></span><b data-i18n="why.4.t"></b><p data-i18n="why.4.d"></p></div>
+      <div class="why-it ic-host"><span class="why-ico" data-icon="bolt"></span><b data-i18n="why.1.t">Sell faster</b><p data-i18n="why.1.d">Your project is clear at a glance. Buyers decide sooner.</p></div>
+      <div class="why-it ic-host"><span class="why-ico" data-icon="trend"></span><b data-i18n="why.2.t">Sell for more</b><p data-i18n="why.2.d">A high-end image supports a high-end price.</p></div>
+      <div class="why-it ic-host"><span class="why-ico" data-icon="shield"></span><b data-i18n="why.3.t">Build trust</b><p data-i18n="why.3.d">A clear brand reassures, even before the first stone.</p></div>
+      <div class="why-it ic-host"><span class="why-ico" data-icon="star"></span><b data-i18n="why.4.t">Stand out</b><p data-i18n="why.4.d">Among dozens of projects, yours is the one they remember.</p></div>
     </div>
   </div>
   <div class="dark studio">
@@ -201,36 +266,36 @@
       <figure class="studio-photo"><picture><source media="(max-width: 900px)" srcset="assets/img/studio-equipe-mobile.jpg?v=5" width="1080" height="897"><img src="assets/img/studio-equipe.jpg?v=6" alt="The Verlaine team" data-i18n-alt="team.alt" loading="lazy" width="1080" height="1456"></picture></figure>
       <div class="studio-txt">
         <span class="flag-fr" role="img" aria-label="France"></span>
-        <h3 data-i18n="team.h"></h3>
-        <p class="studio-lead" data-i18n="team.lead"></p>
+        <h3 data-i18n="team.h">The French touch,<br>for your villas.</h3>
+        <p class="studio-lead" data-i18n="team.lead">A strong background in design, art direction and real estate. We know what makes an international buyer fall for a villa, and we build your project the way a luxury house builds its brand.</p>
       <ul class="studio-p">
-        <li><b data-i18n="team.1.t"></b><p data-i18n="team.1.d"></p></li>
-        <li><b data-i18n="team.2.t"></b><p data-i18n="team.2.d"></p></li>
-        <li><b data-i18n="team.3.t"></b><p data-i18n="team.3.d"></p></li>
+        <li><b data-i18n="team.1.t">Art direction</b><p data-i18n="team.1.d">A French eye: restraint, light, materials. An image that looks high-end.</p></li>
+        <li><b data-i18n="team.2.t">Real estate</b><p data-i18n="team.2.d">Off-plan sales, foreign buyers, investors: we know what they need to see.</p></li>
+        <li><b data-i18n="team.3.t">One studio</b><p data-i18n="team.3.d">Brand, 3D, website, documents: one team, one consistent image.</p></li>
       </ul>
       </div>
     </div>
   </div>
   <div class="method">
-    <p class="eyebrow method-k" data-i18n="how.eyebrow"></p>
+    <p class="eyebrow method-k" data-i18n="how.eyebrow">Our method</p>
     <ol class="method-steps">
-      <li><span class="n">01</span><b data-i18n="how.1.t"></b><p data-i18n="how.1.d"></p></li>
-      <li><span class="n">02</span><b data-i18n="how.2.t"></b><p data-i18n="how.2.d"></p></li>
-      <li><span class="n">03</span><b data-i18n="how.3.t"></b><p data-i18n="how.3.d"></p></li>
+      <li><span class="n">01</span><b data-i18n="how.1.t">A 30-minute call</b><p data-i18n="how.1.d">You show us your project, plans and prices.</p></li>
+      <li><span class="n">02</span><b data-i18n="how.2.t">We create everything</b><p data-i18n="how.2.d">Brand, renders, website and documents. 3 to 10 weeks.</p></li>
+      <li><span class="n">03</span><b data-i18n="how.3.t">You sell</b><p data-i18n="how.3.d">You receive all files, ready for buyers and investors.</p></li>
     </ol>
   </div>
 </section>
 
 <!-- 6. Questions -->
 <section class="wrap sec faq-sec" id="faq">
-  <div><p class="eyebrow" data-i18n="faq.eyebrow"></p><h2 data-i18n="faq.h2"></h2></div>
+  <div><p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p><h2 data-i18n="faq.h2">Questions</h2></div>
   <div class="faq">
-    <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
-    <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
-    <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
-    <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
-    <details><summary data-i18n="q5"></summary><p data-i18n="a5"></p></details>
-    <details><summary data-i18n="q6"></summary><p data-i18n="a6"></p></details>
+    <details><summary data-i18n="q1">Do you only work in Bali?</summary><p data-i18n="a1">No. Bali and Lombok first, and anywhere else remotely.</p></details>
+    <details><summary data-i18n="q2">What do you need to start?</summary><p data-i18n="a2">Your plans, photos of the land and your price range.</p></details>
+    <details><summary data-i18n="q3">Can I start small?</summary><p data-i18n="a3">Yes. Choose only what you need now and add the rest later.</p></details>
+    <details><summary data-i18n="q4">How does payment work?</summary><p data-i18n="a4">In USD, by bank transfer. 50% to start, 50% on delivery. With The Partnership, you pay nothing upfront, only when a villa sells, on terms agreed in writing.</p></details>
+    <details><summary data-i18n="q5">How many revisions?</summary><p data-i18n="a5">Two rounds of revisions per deliverable.</p></details>
+    <details><summary data-i18n="q6">Who owns the files?</summary><p data-i18n="a6">You do, once the balance is paid.</p></details>
   </div>
 </section>
 
@@ -240,6 +305,13 @@
 <footer class="wrap">
   <div class="foot">
     <a href="#top" class="logo" aria-label="Verlaine"><i aria-hidden="true"></i><span class="logo-t">Verlaine</span></a>
+    <nav class="foot-nav" aria-label="More from Verlaine">
+      <a href="villa-branding/">Villa branding</a>
+      <a href="villa-3d-renders/">3D renders</a>
+      <a href="villa-website-design/">Villa websites</a>
+      <a href="villa-brochure-design/">Brochures</a>
+      <a href="off-plan-villa-marketing/">Off-plan guide</a>
+    </nav>
     <span>© 2026</span>
   </div>
 </footer>
@@ -327,13 +399,13 @@
 
 <div class="mbar" id="mbar">
   <b id="mbarTotal"></b>
-  <a class="btn btn-light" href="#quote" data-i18n="mbar.btn"></a>
+  <a class="btn btn-light" href="#quote" data-i18n="mbar.btn">See my quote</a>
 </div>
 
 <script src="assets/js/offer-data.js?v=sm8"></script>
 <script src="assets/js/icons.js"></script>
-<script src="assets/js/i18n.js?v=off6"></script>
-<script src="assets/js/app.js?v=off4"></script>
+<script src="assets/js/i18n.js?v=off7"></script>
+<script src="assets/js/app.js?v=off5"></script>
 <script src="assets/js/motion.js?v=off1" onerror="document.documentElement.classList.remove('mv')"></script>
 </body>
 </html>
