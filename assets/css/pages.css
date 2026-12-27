@@ -1,0 +1,97 @@
+/* VERLAINE — pages de fond (branding, 3D, site, brochure, guide, étude de cas).
+   S'ajoute à site.css : mêmes couleurs, mêmes arrondis, mêmes boutons. */
+.pg-crumb { display: flex; flex-wrap: wrap; gap: 0 8px; padding-top: 28px; color: var(--muted); font-size: 14px; }
+.pg-crumb a:hover { color: var(--ink); }
+
+/* Ouverture : le texte à gauche, une photo verticale à droite */
+.pg-hero { display: grid; grid-template-columns: 7fr 5fr; gap: 40px 64px; align-items: center; padding-top: 28px; }
+.pg-hero h1 { font-size: clamp(42px, 5.6vw, 84px); letter-spacing: -.045em; line-height: 1; text-wrap: balance; }
+.pg-hero .lead { margin-top: 26px; max-width: 30em; color: var(--ink); font-size: 19px; line-height: 1.5; text-wrap: pretty; }
+.pg-hero .btn { margin-top: 32px; }
+.pg-photo { position: relative; overflow: hidden; border-radius: var(--r-l); }
+.pg-photo img { width: 100%; height: auto; max-height: 640px; aspect-ratio: 4 / 5; object-fit: cover; }
+.bw img { filter: grayscale(1); }
+.bw::after { content: ""; position: absolute; inset: 0; background: url(../img/grain.png) 0 0 / 128px; mix-blend-mode: overlay; opacity: .3; pointer-events: none; }
+
+/* Texte : le titre à gauche, la lecture à droite */
+.pg-split { display: grid; grid-template-columns: 5fr 7fr; gap: 20px 64px; align-items: start; }
+.pg-split h2 { text-wrap: balance; }
+.pg-text { max-width: 640px; font-size: 17px; line-height: 1.65; }
+.pg-text > * + * { margin-top: 18px; }
+.pg-text h3 { margin-top: 40px; font-size: 22px; font-weight: 400; letter-spacing: -.02em; line-height: 1.25; }
+.pg-text h3 + * { margin-top: 8px; }
+.pg-text ul, .pg-text ol { padding-left: 20px; }
+.pg-text li + li { margin-top: 8px; }
+.pg-text li::marker { color: var(--muted); }
+.pg-text a, .pg-note a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pg-text a:hover, .pg-note a:hover { color: var(--muted); }
+.pg-text strong { font-weight: 500; }
+
+/* Avant / après, côte à côte */
+.pg-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pg-pair + .pg-pair { margin-top: 20px; }
+.pg-pair img { width: 100%; height: auto; object-fit: cover; border-radius: var(--r); background: #e6e2d9; }
+.pg-pair figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
+.pg-gal figure { position: relative; overflow: hidden; border-radius: var(--r); }
+.pg-gal figcaption { position: absolute; top: 14px; left: 14px; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,.9); color: var(--ink); font-size: 12px; }
+.pg-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
+
+/* Repères : quatre points en deux colonnes */
+.pg-points { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; list-style: none; }
+.pg-points li { padding: 24px 0 28px; border-top: 1px solid var(--line); }
+.pg-points h3, .pg-points b { display: block; font-size: clamp(20px, 1.8vw, 24px); font-weight: 300; letter-spacing: -.02em; line-height: 1.25; }
+.pg-points p { margin-top: 8px; max-width: 34em; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.pg-steps { grid-template-columns: repeat(4, 1fr); }
+
+/* Le projet Lavender, en une ligne */
+.pg-case { display: grid; grid-template-columns: 5fr 7fr; align-items: stretch; overflow: hidden; border-radius: var(--r-l); background: #111; color: #fff; }
+.pg-case .pg-ci { position: relative; min-height: 360px; overflow: hidden; }
+.pg-case img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.pg-case:hover img { transform: scale(1.03); }
+.pg-case .pg-ct { display: flex; flex-direction: column; justify-content: center; padding: 48px; }
+.pg-case small { color: rgba(255,255,255,.62); font-size: 14px; }
+.pg-case b { margin-top: 10px; font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -.03em; line-height: 1.12; }
+.pg-case .pg-cd { margin-top: 14px; max-width: 32em; color: rgba(255,255,255,.72); line-height: 1.6; }
+.pg-case .pg-more { display: inline-flex; align-items: center; gap: 12px; margin-top: 28px; font-size: 15px; }
+
+/* Galerie de l'étude de cas (en couleur) */
+.pg-gal { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+.pg-gal figure { grid-column: span 4; }
+.pg-gal .g6 { grid-column: span 6; }
+.pg-gal .g8 { grid-column: span 8; }
+.pg-gal .g3 { grid-column: span 3; }
+.pg-gal img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.pg-gal .g6 img { aspect-ratio: 4 / 3; } .pg-gal .g8 img { aspect-ratio: 1.63; } .pg-gal .g3 img { aspect-ratio: 1; }
+.pg-gal .top img { object-position: 50% 0; }
+
+/* Fin de page */
+.pg-end { display: grid; grid-template-columns: 1fr auto; gap: 28px 40px; align-items: end; padding: 64px; }
+.pg-end h2 { max-width: 14em; font-size: clamp(30px, 3.4vw, 50px); letter-spacing: -.03em; line-height: 1.06; }
+.pg-end p { margin-top: 18px; max-width: 34em; color: var(--dark-muted); line-height: 1.6; }
+.pg-end .btn { background: #fff; color: var(--ink); } .pg-end .btn .arr { background: var(--ink); color: #fff; }
+
+/* 404 */
+.pg-404 { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.pg-404 h1 { font-size: clamp(42px, 5.6vw, 84px); letter-spacing: -.045em; }
+.pg-404 p { margin-top: 20px; color: var(--muted); font-size: 18px; }
+.pg-404 .btn { margin-top: 32px; }
+
+@media (max-width: 900px) {
+  .pg-hero, .pg-split, .pg-case, .pg-end { grid-template-columns: 1fr; }
+  .pg-hero { gap: 36px; }
+  .pg-photo { border-radius: var(--r); } .pg-photo img { aspect-ratio: 1; }
+  .pg-steps { grid-template-columns: 1fr 1fr; }
+  .pg-case .pg-ci { height: 270px; min-height: 0; }
+  .pg-case .pg-ct { padding: 28px 24px 32px; }
+  .pg-gal figure { grid-column: span 6; } .pg-gal .g3 { grid-column: span 3; } .pg-gal .g8, .pg-gal .mw { grid-column: span 12; }
+  .pg-gal .g8 img, .pg-gal .mw img { aspect-ratio: 4 / 3; } .pg-gal .g6 img { aspect-ratio: 1; }
+  .pg-end { padding: 44px 24px; justify-items: start; }
+}
+@media (max-width: 620px) {
+  .pg-hero .lead { font-size: 18px; }
+  .pg-text { font-size: 16px; }
+  .pg-points, .pg-steps { grid-template-columns: 1fr; }
+  .pg-pair { gap: 8px; } .pg-pair img { border-radius: 14px; }
+  .pg-gal figcaption { top: 10px; left: 10px; }
+  .pg-gal { gap: 8px; }
+}

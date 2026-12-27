@@ -262,6 +262,9 @@ h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -.025e
 footer.wrap { padding-top: 72px; padding-bottom: 28px; }
 .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--line); padding-top: 22px; font-size: 14px; color: var(--muted); }
 .foot .logo { color: var(--ink); }
+/* Liens discrets vers les pages de fond */
+.foot-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 24px; }
+@media (max-width: 900px) { .foot { flex-wrap: wrap; } .foot-nav { order: 3; flex-basis: 100%; justify-content: flex-start; gap: 0 20px; } .foot-nav a { padding: 7px 0; } }
 /* Pied de page : VERLAINE en Helvetica, le V crème dans un carré noir arrondi (l'en-tête garde Editor's Note) */
 .foot .logo { gap: 11px; }
 /* Même logotype que l'en-tête : le V du logo + « ERLAINE » en GT Super épaissi */
