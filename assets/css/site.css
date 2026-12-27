@@ -47,6 +47,10 @@ h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -.025e
 .head { position: sticky; top: 0; z-index: 50; background: rgba(243, 241, 236, .9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .head-in { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 72px; gap: 20px; }
 .head-l { display: flex; align-items: center; gap: 30px; }
+/* Sur l'accueil : la marque seule, le menu entre quand on descend plus bas */
+.head-in > *:not(.head-logo) { transition: opacity .45s ease, transform .45s cubic-bezier(.2, .7, .2, 1), visibility 0s; }
+.head.at-hero .head-in > *:not(.head-logo) { opacity: 0; visibility: hidden; transform: translateY(-10px); transition: opacity .3s ease, transform .3s ease, visibility 0s .3s; }
+@media (prefers-reduced-motion: reduce) { .head.at-hero .head-in > *:not(.head-logo) { transform: none; } .head-in > *:not(.head-logo) { transition-property: opacity, visibility; } }
 .head-logo { font-size: 29px; gap: 9px; } .head-logo i { width: 31px; height: 30px; margin-top: -3px; }
 /* Logo : la typo de la DA Verlaine (Editor's Note Light, capitales) */
 .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 23px; font-weight: 300; letter-spacing: .04em; line-height: 1; text-transform: uppercase; }
@@ -81,12 +85,9 @@ h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -.025e
   .mnav .lang { display: inline-flex; gap: 14px; margin-top: 20px; font-size: 15px; }
 }
 
-/* Accroche : photo N&B en fond, liste à cocher + devis */
-.hero { padding-top: 12px; }
-.hero-box { position: relative; border-radius: var(--r-l); overflow: hidden; padding: 30px; background: url(../img/grain-soft.png) 0 0 / 128px, #333 url(../img/ph/hero-bw.jpg) center 45% / cover no-repeat; background-blend-mode: soft-light, normal; }
-.hero-box::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,10,.55) 0%, rgba(10,10,10,.25) 35%, rgba(10,10,10,.35) 100%); }
+/* À la carte : liste à cocher + devis, sur un fond uni */
+.hero-box { position: relative; border-radius: var(--r-l); padding: 14px; background: var(--beige); }
 .hero-box > * { position: relative; }
-.hero-top { color: #fff; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px 40px; flex-wrap: wrap; margin-bottom: 22px; }
 .lead { font-size: 18px; font-weight: 300; color: rgba(255,255,255,.88); max-width: 26em; text-wrap: balance; }
 .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
 .cfg { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 14px; align-items: start; }
@@ -160,7 +161,7 @@ h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -.025e
 
 /* Projets */
 /* Réalisations : une rangée qu'on fait glisser */
-.rail { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.rail { display: flex; gap: 14px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
 .rail::-webkit-scrollbar { display: none; }
 .rail > .card { flex: 0 0 calc((100% - 28px) / 3); scroll-snap-align: start; }
 .sec-act { display: flex; align-items: center; gap: 18px; }
@@ -319,7 +320,7 @@ html:has(.modal[open]) { overflow: hidden; }
   .modal h2 { font-size: 22px; }
   footer.wrap { padding-bottom: 96px; }
   .foot { font-size: 13px; }
-  .hero-box { padding: 18px; }
+  .hero-box { padding: 10px; }
   .dark, .beige { padding: 20px; }
   .mbar { display: flex; }
 }
@@ -576,7 +577,7 @@ html:has(.sheet[open]) { overflow: hidden; }
 .cs-type { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
 .ty { background: #EDE7D9; color: #414639; border-radius: 16px; padding: 24px 26px 26px; }
 .ty:nth-child(2) { background: #414639; color: #EDE7D9; } .ty:nth-child(3) { background: #614C67; color: #EDE7D9; }
-.ty:nth-child(n+2) img { filter: invert(1) sepia(.2); }
+.ty:nth-child(n+2) img { filter: invert(1) grayscale(1); }
 .ty:nth-child(n+2) small, .ty:nth-child(n+2) em { color: #DCC49B; } .ty:nth-child(n+2) p { color: rgba(237,231,217,.72); }
 .ty small { display: block; color: var(--bronze); font-size: 12px; }
 .ty img { height: 66px; width: auto; margin: 26px 0 22px; }
@@ -839,3 +840,78 @@ html:has(.sheet[open]) { overflow: hidden; }
   .ba .t-web .t-scr { top: 20px; }
   .t-phone { border-width: 1px; }
 }
+
+/* ——— Les trois offres : cartes claires, la troisième en sombre (autre façon de payer) ——— */
+.off { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 14px; }
+.off-c { display: grid; grid-row: span 7; grid-template-rows: subgrid; row-gap: 0; align-content: start; overflow: hidden; padding: 10px 10px 12px; border-radius: var(--r-l); background: var(--white); }
+.off-c > :not(.off-img, .btn) { margin-left: 16px; margin-right: 16px; }
+.off-img { position: relative; display: flex; gap: 2px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r); }
+.off-img::after { content: ""; position: absolute; inset: 0; background: url(../img/grain.png) 0 0 / 128px; mix-blend-mode: overlay; opacity: .3; pointer-events: none; }
+.off-img img { width: 100%; height: 100%; object-fit: cover; }
+.off-half { flex: 1 1 0; min-width: 0; overflow: hidden; }
+.off-for { margin-top: 24px; color: var(--muted); font-size: 14px; }
+.off-c h3 { margin-top: 4px; font-size: clamp(28px, 2.7vw, 36px); font-weight: 300; letter-spacing: -.03em; line-height: 1.1; }
+.off-t { margin-top: 20px; font-size: 18px; line-height: 1.35; letter-spacing: -.01em; text-wrap: balance; }
+.off-d { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+.off-pay { margin-top: 26px; padding: 16px 0 20px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.4; }
+.off-pay span { display: block; margin-bottom: 2px; color: var(--muted); font-size: 13px; }
+.off-pay b { font-weight: 400; }
+.off-c .btn { justify-content: space-between; }
+.off-dark { background: var(--dark); color: #fff; }
+.off-dark .off-for, .off-dark .off-d, .off-dark .off-pay span { color: var(--dark-muted); }
+.off-dark .off-pay { border-color: rgba(255,255,255,.14); }
+.off-dark .btn { background: #fff; color: var(--ink); } .off-dark .btn .arr { background: var(--ink); color: #fff; }
+@media (max-width: 960px) {
+  .off { grid-template-columns: 1fr; row-gap: 12px; }
+  .off-c { grid-row: auto; grid-template-rows: none; border-radius: 28px; }
+  .off-img { aspect-ratio: 3 / 2; }
+}
+@media (max-width: 760px) { .off-c { padding: 8px 8px 10px; } .off-c > :not(.off-img, .btn) { margin-left: 14px; margin-right: 14px; } .off-img { border-radius: 20px; } }
+
+/* ——— Accueil pleine largeur : le ciel de la photo se fond dans la page, le titre est posé dedans ——— */
+.hx { position: relative; isolation: isolate; height: calc(100vh - 72px); height: calc(100svh - 72px); min-height: 600px; max-height: 1060px; overflow: hidden; background: var(--bg); text-align: center; }
+/* La photo est multipliée sur le fond clair ; son ciel, poussé au blanc, disparaît */
+.hx-bg { position: absolute; z-index: 0; left: 0; right: 0; top: 31%; bottom: 0; overflow: hidden; mix-blend-mode: multiply;
+  --fade: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.001) 3.8%, rgba(0,0,0,0.005) 7.6%, rgba(0,0,0,0.014) 11.4%, rgba(0,0,0,0.03) 15.2%, rgba(0,0,0,0.055) 19%, rgba(0,0,0,0.088) 22.8%, rgba(0,0,0,0.131) 26.6%, rgba(0,0,0,0.183) 30.4%, rgba(0,0,0,0.245) 34.2%, rgba(0,0,0,0.315) 38%, rgba(0,0,0,0.391) 41.8%, rgba(0,0,0,0.473) 45.6%, rgba(0,0,0,0.557) 49.4%, rgba(0,0,0,0.641) 53.2%, rgba(0,0,0,0.722) 57%, rgba(0,0,0,0.799) 60.8%, rgba(0,0,0,0.867) 64.6%, rgba(0,0,0,0.925) 68.4%, rgba(0,0,0,0.97) 72.2%, rgba(0,0,0,1) 76%);
+  -webkit-mask-image: var(--fade); mask-image: var(--fade); }
+.hx-bg img { width: 100%; height: auto; min-height: 100%; max-width: none; object-fit: cover; object-position: 50% 0; filter: grayscale(1) brightness(1.09); }
+/* Grain net, un pixel d'écran par grain : redonne du piqué à la photo agrandie */
+.hx-bg::after { content: ""; position: absolute; inset: 0; background: url(../img/grain-hero.png) 0 0 / 200px; mix-blend-mode: hard-light; opacity: .32; pointer-events: none; }
+@media (max-resolution: 1.4dppx) { .hx-bg::after { background-size: 400px; } }
+.hx-in { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; max-width: none; padding-top: clamp(44px, 10vh, 112px); }
+.hx h1 { font-size: clamp(46px, 7vw, 132px); letter-spacing: -.045em; line-height: .98; text-wrap: balance; }
+.hx .lead { max-width: none; margin-top: clamp(18px, 2.6vh, 28px); color: var(--ink); font-size: 20px; line-height: 1.35; }
+.hx-btn { height: 68px; margin-top: clamp(18px, 2.6vh, 28px); padding: 0 10px 0 32px; gap: 28px; font-size: 18px; }
+.hx-btn .arr { width: 48px; height: 48px; }
+.hx-btn .arr svg { width: 19px; height: 19px; }
+@media (prefers-reduced-motion: no-preference) {
+  .hx-bg img { transform-origin: 50% 100%; animation: hx-zoom 26s ease-in-out infinite alternate; }
+  @keyframes hx-zoom { from { transform: scale(1); } to { transform: scale(1.05); } }
+}
+@media (max-width: 760px) {
+  .hx { min-height: 580px; }
+  html[lang="fr"] .hx { min-height: 720px; }   /* titre français sur trois lignes : le bouton reste au-dessus de la photo */
+  .hx-in { padding-top: clamp(52px, 11vh, 100px); }
+  .hx-bg { top: 45%; --fade: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.001) 2.1%, rgba(0,0,0,0.005) 4.2%, rgba(0,0,0,0.014) 6.3%, rgba(0,0,0,0.03) 8.4%, rgba(0,0,0,0.055) 10.5%, rgba(0,0,0,0.088) 12.6%, rgba(0,0,0,0.131) 14.7%, rgba(0,0,0,0.183) 16.8%, rgba(0,0,0,0.245) 18.9%, rgba(0,0,0,0.315) 21%, rgba(0,0,0,0.391) 23.1%, rgba(0,0,0,0.473) 25.2%, rgba(0,0,0,0.557) 27.3%, rgba(0,0,0,0.641) 29.4%, rgba(0,0,0,0.722) 31.5%, rgba(0,0,0,0.799) 33.6%, rgba(0,0,0,0.867) 35.7%, rgba(0,0,0,0.925) 37.8%, rgba(0,0,0,0.97) 39.9%, rgba(0,0,0,1) 42%); }
+  .hx-bg img { height: 100%; object-position: 14% 0; }
+  .hx .lead { max-width: 18em; font-size: 18px; }
+  .hx-btn { height: 62px; padding-left: 28px; } .hx-btn .arr { width: 42px; height: 42px; }
+}
+
+/* ——— Apparitions (assets/js/motion.js) ——— */
+/* « mv » : la page est retenue jusqu'au démarrage des animations ; si le script n'arrive pas, tout se montre seul après 4 s */
+.mv .hx-in, .mv .hx-bg, .mv .head-logo, .mv main > section:not(#hero) { opacity: 0; animation: mv-safe .6s 4s forwards; }
+@keyframes mv-safe { to { opacity: 1; } }
+.mv-wait { opacity: 0; }
+.mv-line { display: block; overflow: hidden; white-space: nowrap; padding-bottom: .2em; margin-bottom: -.2em; }
+.mv-line > span { display: block; }
+@media print {
+  .mv-wait, .mv .hx-in, .mv .hx-bg, .mv .head-logo, .mv main > section { opacity: 1 !important; animation: none !important; }
+  .hx-in { opacity: 1 !important; translate: none !important; } .hx-bg img { translate: none !important; }
+}
+
+/* ——— Toutes les images en noir et blanc, sauf l'avant / après (#ba) ——— */
+.off-img img, .studio-photo img, .sh-grid img, .cs-flyers img, .cs-ig2 img, .cs-icons img, .case .cs-screen img, .case .cs-live { filter: grayscale(1); }
+/* figures et pages du deck entières : le fond coloré du logo ou de la page suit l'image */
+.case figure:not(.cs-icons figure), .case .dks { filter: grayscale(1); }
+.case .cs-web { background-color: #808080; background-blend-mode: luminosity; }
