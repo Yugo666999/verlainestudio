@@ -5,7 +5,7 @@ window.I18N = {
     "nav.work": "Projects", "nav.how": "Why us", "nav.contact": "Contact", "nav.cta": "Get a quote",
 
     "hero.h1": "Sell higher and faster,<br>with great design.",
-    "hero.lead": "We give your villas the high-end image that makes buyers choose them.",
+    "hero.lead": "Villas with a strong brand sell for up to 10 to 15% more.",
 
     "list.eyebrow": "À la carte", "list.h2": "Need something else?",
     "list.sub": "If none of the three offers fits your project, choose what you need and we send you a quote.",
@@ -121,7 +121,7 @@ window.I18N = {
     "nav.work": "Projets", "nav.how": "Pourquoi nous", "nav.contact": "Contact", "nav.cta": "Devis",
 
     "hero.h1": "Vendez plus cher et plus vite,<br>grâce au design.",
-    "hero.lead": "Nous donnons à vos villas l'image haut de gamme qui les fait choisir.",
+    "hero.lead": "Une villa avec une vraie image se vend jusqu'à 10 à 15 % plus cher.",
 
     "list.eyebrow": "À la carte", "list.h2": "Besoin d'autre chose ?",
     "list.sub": "Si aucune des trois offres ne correspond à votre projet, choisissez ce qu'il vous faut et recevez votre devis.",
