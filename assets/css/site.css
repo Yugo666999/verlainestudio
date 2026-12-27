@@ -577,7 +577,7 @@ html:has(.sheet[open]) { overflow: hidden; }
 .cs-type { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
 .ty { background: #EDE7D9; color: #414639; border-radius: 16px; padding: 24px 26px 26px; }
 .ty:nth-child(2) { background: #414639; color: #EDE7D9; } .ty:nth-child(3) { background: #614C67; color: #EDE7D9; }
-.ty:nth-child(n+2) img { filter: invert(1) grayscale(1); }
+.ty:nth-child(n+2) img { filter: invert(1) sepia(.2); }
 .ty:nth-child(n+2) small, .ty:nth-child(n+2) em { color: #DCC49B; } .ty:nth-child(n+2) p { color: rgba(237,231,217,.72); }
 .ty small { display: block; color: var(--bronze); font-size: 12px; }
 .ty img { height: 66px; width: auto; margin: 26px 0 22px; }
@@ -910,8 +910,5 @@ html:has(.sheet[open]) { overflow: hidden; }
   .hx-in { opacity: 1 !important; translate: none !important; } .hx-bg img { translate: none !important; }
 }
 
-/* ——— Toutes les images en noir et blanc, sauf l'avant / après (#ba) ——— */
-.off-img img, .studio-photo img, .sh-grid img, .cs-flyers img, .cs-ig2 img, .cs-icons img, .case .cs-screen img, .case .cs-live { filter: grayscale(1); }
-/* figures et pages du deck entières : le fond coloré du logo ou de la page suit l'image */
-.case figure:not(.cs-icons figure), .case .dks { filter: grayscale(1); }
-.case .cs-web { background-color: #808080; background-blend-mode: luminosity; }
+/* ——— Toutes les images en noir et blanc, sauf l'avant / après (#ba) et la fiche projet Lavender (.case) ——— */
+.off-img img, .studio-photo img, .sh-grid img { filter: grayscale(1); }
