@@ -1,7 +1,7 @@
 /* Textes du site, anglais (principal) et français. */
 window.I18N = {
   en: {
-    "meta.title": "Verlaine · Sell your villas for more",
+    "meta.title": "Verlaine · Branding studio for villa developers in Bali",
     "nav.work": "Projects", "nav.how": "Why us", "nav.contact": "Contact", "nav.cta": "Get a quote",
 
     "hero.h1": "Sell higher and faster,<br>with great design.",
@@ -117,7 +117,7 @@ window.I18N = {
   },
 
   fr: {
-    "meta.title": "Verlaine · Vendez vos villas plus cher",
+    "meta.title": "Verlaine · Studio de branding pour promoteurs de villas à Bali",
     "nav.work": "Projets", "nav.how": "Pourquoi nous", "nav.contact": "Contact", "nav.cta": "Devis",
 
     "hero.h1": "Vendez plus cher et plus vite,<br>grâce au design.",

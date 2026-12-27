@@ -137,7 +137,7 @@
     sheet.querySelector(".sh-in").scrollTop = 0;
   }
   const openProject = id => { showProject(P.findIndex(p => p.id === id)); sheet.showModal(); };
-  document.addEventListener("click", e => { const c = e.target.closest("[data-proj]"); if (c) openProject(c.dataset.proj); });
+  document.addEventListener("click", e => { const c = e.target.closest("[data-proj]"); if (!c || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); openProject(c.dataset.proj); });   /* un vrai lien vers work/lavender/ pour Google et l'ouverture dans un onglet */
   document.addEventListener("keydown", e => { const c = e.target.closest && e.target.closest("[data-proj]"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openProject(c.dataset.proj); } });
   sheet.addEventListener("click", e => { if (e.target === sheet || e.target.closest("[data-close]")) sheet.close(); });
   $("#pNext").addEventListener("click", () => showProject(cur + 1));
