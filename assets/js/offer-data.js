@@ -21,7 +21,7 @@ window.OFFER = {
       en: { name: "Your brand identity", short: "Unique, memorable and instantly recognisable.",
             inc: ["Brand name creation (if needed)", "Main logo and professional variations", "Colour palette and type system", "Visual world and art direction", "Professional Brand Book (PDF)", "Visual direction for your photos and content", "Ready-to-use Instagram templates"] },
       fr: { name: "Votre identité de marque", short: "Unique, mémorable et reconnaissable.",
-            inc: ["Création du nom de marque (si nécessaire)", "Logo principal et déclinaisons professionnelles", "Palette de couleurs et système typographique", "Univers graphique et direction artistique", "Brand Book professionnel (PDF)", "Direction visuelle pour vos photos et contenus", "Templates Instagram prêts à l’emploi"] } },
+            inc: ["Création du nom de marque (si nécessaire)", "Logo principal et déclinaisons professionnelles", "Palette de couleurs et système typographique", "Univers graphique et direction artistique", "Brand Book professionnel (PDF)", "Direction visuelle pour vos photos et contenus", "Templates Instagram prêts à l'emploi"] } },
     { id: "visuals", icon: "cube", price: 1800, max: 1,
       en: { name: "Plans & 3D images", short: "Realistic images of your villas before they are built.",
             inc: ["Floor plans, nicely laid out", "Exterior 3D images, true to life", "Interior 3D images buyers can see themselves in", "For one villa model"] },
@@ -45,7 +45,7 @@ window.OFFER = {
     { id: "social", icon: "chat", price: 900, max: 1,
       en: { name: "Social media", short: "We post for you, every month.",
             inc: ["Posts that showcase your villas", "Stories", "Texts and visuals in your brand style"] },
-      fr: { name: "Réseaux sociaux", short: "On publie pour vous, chaque mois.",
+      fr: { name: "Réseaux sociaux", short: "Nous publions pour vous, chaque mois.",
             inc: ["Des publications qui mettent vos villas en valeur", "Des stories", "Textes et visuels dans le style de la marque"] } }
   ],
 

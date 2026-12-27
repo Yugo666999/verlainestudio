@@ -213,7 +213,13 @@
 
   /* Menu mobile */
   const burger = $(".burger"), mnav = $("#mnav");
-  const menu = open => { burger.setAttribute("aria-expanded", open); mnav.classList.toggle("open", open); };
+  /* Tant que l'accueil est à l'écran, l'en-tête ne montre que la marque ; le reste arrive une fois l'accueil passé */
+  const head = $("#head"), heroSec = $("#hero");
+  const headUpd = () => head.classList.toggle("at-hero", !!heroSec && !mnav.classList.contains("open") && heroSec.getBoundingClientRect().bottom > head.offsetHeight + 100);
+  addEventListener("scroll", headUpd, { passive: true });
+  addEventListener("resize", headUpd);
+  headUpd();
+  const menu = open => { burger.setAttribute("aria-expanded", open); mnav.classList.toggle("open", open); headUpd(); };
   burger.addEventListener("click", () => menu(burger.getAttribute("aria-expanded") !== "true"));
   mnav.addEventListener("click", e => { if (e.target.closest("a")) menu(false); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
@@ -257,7 +263,9 @@
   /* Barre mobile : total visible quand le devis sort de l'écran */
   const mbar = $("#mbar");
   let quoteSeen = true;
-  const onScroll = () => mbar.classList.toggle("show", !quoteSeen && Object.keys(qty).length > 0);
+  const hero = $("#hero");
+  const pastHero = () => !hero || hero.getBoundingClientRect().bottom < innerHeight * .4;   /* ne couvre pas le bouton de l'accueil */
+  const onScroll = () => mbar.classList.toggle("show", !quoteSeen && pastHero() && Object.keys(qty).length > 0);
   new IntersectionObserver(es => { quoteSeen = es[0].isIntersecting; onScroll(); }).observe($("#quote"));
   addEventListener("scroll", onScroll, { passive: true });
 })();
