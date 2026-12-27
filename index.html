@@ -4,21 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title data-i18n-title="meta.title">Verlaine · Sell your villas for more</title>
-<meta name="description" content="Brand, 3D renders, website and brochure for villa developers in Bali and Asia. Fixed prices, shown instantly.">
+<meta name="description" content="High-end branding, 3D, websites and brochures for villa developers in Bali and Asia.">
 <meta name="theme-color" content="#f3f1ec">
 <link rel="icon" href="assets/img/favicon.svg">
 <link rel="canonical" href="https://verlainestudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://verlainestudio.com/">
 <meta property="og:title" content="Verlaine · Sell your villas for more">
-<meta property="og:description" content="Brand, 3D renders, website and brochure for villa developers in Bali and Asia. Fixed prices, shown instantly.">
+<meta property="og:description" content="High-end branding, 3D, websites and brochures for villa developers in Bali and Asia.">
 <meta property="og:image" content="https://verlainestudio.com/assets/img/ph/work-lav.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/css/site.css?v=np1">
+<script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("mv");</script>
+<link rel="stylesheet" href="assets/css/site.css?v=off10">
 </head>
 <body>
 
 <header class="head" id="head">
+  <script>if (/^(#(top|hero)?)?$/.test(location.hash)) document.getElementById("head").classList.add("at-hero");</script>
   <div class="wrap head-in">
     <div class="head-l">
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
@@ -46,28 +48,13 @@
 
 <main id="top">
 
-<!-- 1. Accroche : liste à cocher + devis -->
-<section class="wrap hero" id="offer">
-  <div class="hero-box">
-    <div class="hero-top">
-      <h1 data-i18n="hero.h1"></h1>
-      <p class="lead" data-i18n="hero.lead"></p>
-    </div>
-    <div class="cfg">
-      <div class="list">
-        <div class="list-head"><b data-i18n="list.h"></b><span class="muted" data-i18n="list.hint"></span></div>
-        <div class="svcs" id="list"></div>
-      </div>
-      <aside class="quote" id="quote">
-        <div class="q-head"><b data-i18n="quote.h"></b><span class="muted" id="qCount"></span></div>
-        <ul class="q-lines" id="qLines"></ul>
-        <p class="q-empty" id="qEmpty" data-i18n="quote.empty"></p>
-        <div class="q-foot">
-          <a class="btn" href="#devis" data-open><span data-i18n="tot.btn"></span><i class="arr" data-icon="arrow"></i></a>
-          <a class="q-wa" id="qWa" href="#" target="_blank" rel="noopener" data-i18n="tot.wa"></a>
-        </div>
-      </aside>
-    </div>
+<!-- 1. Accroche : le titre dans le ciel, la villa en noir et blanc fondue dans le fond de la page, un bouton -->
+<section class="hx" id="hero">
+  <div class="hx-bg" aria-hidden="true"><img src="assets/img/ph/hero-bw.jpg" alt="" fetchpriority="high"></div>
+  <div class="wrap hx-in">
+    <h1 data-i18n="hero.h1"></h1>
+    <p class="lead" data-i18n="hero.lead"></p>
+    <a class="btn hx-btn" href="#devis" data-open><span data-i18n="tot.btn"></span><i class="arr" data-icon="arrow"></i></a>
   </div>
 </section>
 
@@ -106,6 +93,68 @@
   </div>
 </section>
 
+<!-- 3. Les trois offres : The Launch, The Upgrade, The Partnership -->
+<section class="wrap sec" id="offres">
+  <div class="sec-head">
+    <div><p class="eyebrow" data-i18n="off.eyebrow"></p><h2 data-i18n="off.h2"></h2></div>
+    <p class="sec-sub" data-i18n="off.sub"></p>
+  </div>
+  <div class="off">
+    <article class="off-c">
+      <div class="off-img"><img src="assets/img/ph/off-launch.jpg?v=1" alt="" loading="lazy" style="object-position:34% 50%"></div>
+      <p class="off-for" data-i18n="off.1.for"></p>
+      <h3>The Launch</h3>
+      <p class="off-t" data-i18n="off.1.t"></p>
+      <p class="off-d" data-i18n="off.1.d"></p>
+      <p class="off-pay"><span data-i18n="off.pay"></span><b data-i18n="off.1.pay"></b></p>
+      <a class="btn" href="#devis" data-open data-msg="off.1.msg"><span data-i18n="off.1.btn"></span><i class="arr" data-icon="arrow"></i></a>
+    </article>
+    <article class="off-c">
+      <div class="off-img"><span class="off-half"><img src="assets/img/ph/off-before.jpg?v=1" alt="" loading="lazy" style="object-position:38% 50%"></span><span class="off-half"><img src="assets/img/ph/off-after.jpg?v=1" alt="" loading="lazy" style="object-position:60% 78%"></span></div>
+      <p class="off-for" data-i18n="off.2.for"></p>
+      <h3>The Upgrade</h3>
+      <p class="off-t" data-i18n="off.2.t"></p>
+      <p class="off-d" data-i18n="off.2.d"></p>
+      <p class="off-pay"><span data-i18n="off.pay"></span><b data-i18n="off.2.pay"></b></p>
+      <a class="btn" href="#devis" data-open data-msg="off.2.msg"><span data-i18n="off.2.btn"></span><i class="arr" data-icon="arrow"></i></a>
+    </article>
+    <article class="off-c off-dark">
+      <div class="off-img"><img src="assets/img/ph/off-partner.jpg?v=2" alt="" loading="lazy" style="object-position:50% 50%"></div>
+      <p class="off-for" data-i18n="off.3.for"></p>
+      <h3>The Partnership</h3>
+      <p class="off-t" data-i18n="off.3.t"></p>
+      <p class="off-d" data-i18n="off.3.d"></p>
+      <p class="off-pay"><span data-i18n="off.pay"></span><b data-i18n="off.3.pay"></b></p>
+      <a class="btn" href="#devis" data-open data-msg="off.3.msg"><span data-i18n="off.3.btn"></span><i class="arr" data-icon="arrow"></i></a>
+    </article>
+  </div>
+</section>
+
+<!-- 4. À la carte : liste à cocher + devis, pour les projets qui ne rentrent dans aucune des trois offres -->
+<section class="wrap sec" id="offer">
+  <div class="sec-head">
+    <div><p class="eyebrow" data-i18n="list.eyebrow"></p><h2 data-i18n="list.h2"></h2></div>
+    <p class="sec-sub" data-i18n="list.sub"></p>
+  </div>
+  <div class="hero-box">
+    <div class="cfg">
+      <div class="list">
+        <div class="list-head"><b data-i18n="list.h"></b><span class="muted" data-i18n="list.hint"></span></div>
+        <div class="svcs" id="list"></div>
+      </div>
+      <aside class="quote" id="quote">
+        <div class="q-head"><b data-i18n="quote.h"></b><span class="muted" id="qCount"></span></div>
+        <ul class="q-lines" id="qLines"></ul>
+        <p class="q-empty" id="qEmpty" data-i18n="quote.empty"></p>
+        <div class="q-foot">
+          <a class="btn" href="#devis" data-open><span data-i18n="tot.btn"></span><i class="arr" data-icon="arrow"></i></a>
+          <a class="q-wa" id="qWa" href="#" target="_blank" rel="noopener" data-i18n="tot.wa"></a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <!-- 2. Atouts -->
 <!-- 4. Projets -->
 <section class="wrap sec" id="work">
@@ -113,20 +162,20 @@
     <div><p class="eyebrow" data-i18n="work.eyebrow"></p><h2 data-i18n="work.h2"></h2></div>
     <div class="sec-act">
       <a class="link" href="#devis" data-open><span data-i18n="work.all"></span><i class="link-arr" data-icon="arrow"></i></a>
-      <div class="rail-nav"><button class="prev" type="button" data-rail="-1" aria-label="←"><i data-icon="arrow"></i></button><button type="button" data-rail="1" aria-label="→"><i data-icon="arrow"></i></button></div>
+      <div class="rail-nav"><button class="prev" type="button" data-rail="-1" aria-label="Previous" data-i18n-aria="ui.prev"><i data-icon="arrow"></i></button><button type="button" data-rail="1" aria-label="Next" data-i18n-aria="ui.next"><i data-icon="arrow"></i></button></div>
     </div>
   </div>
   <div class="rail" id="rail">
     <article class="card" data-proj="lavender" role="button" tabindex="0">
-      <div class="img"><img src="assets/img/ph/work-lav.jpg" alt="Lavender" loading="lazy"><span class="tag" data-i18n="work.client"></span></div>
+      <div class="img"><img src="assets/img/ph/work-lav.jpg?v=2" alt="Lavender" loading="lazy"><span class="tag" data-i18n="work.client"></span></div>
       <div class="card-b"><div><b>Lavender</b><span>Kuta, Lombok</span><small data-i18n="work.lav.tags"></small></div><i class="arr-c" data-icon="arrow"></i></div>
     </article>
     <article class="card card-preview" aria-disabled="true">
-      <div class="img"><img src="assets/img/ph/work-sable.jpg" alt="" loading="lazy"><span class="tag" data-i18n="work.client"></span></div>
+      <div class="img"><img src="assets/img/ph/work-sable.jpg?v=2" alt="" loading="lazy"><span class="tag" data-i18n="work.concept"></span></div>
       <div class="card-b"><div><b>Maison Sable</b><span>Uluwatu, Bali</span><small data-i18n="work.c.tags"></small></div><i class="arr-c" data-icon="arrow"></i></div>
     </article>
     <article class="card card-preview" aria-disabled="true">
-      <div class="img"><img src="assets/img/ph/work-terrasses.jpg" alt="" loading="lazy"><span class="tag" data-i18n="work.client"></span></div>
+      <div class="img"><img src="assets/img/ph/work-terrasses.jpg?v=2" alt="" loading="lazy"><span class="tag" data-i18n="work.concept"></span></div>
       <div class="card-b"><div><b>Les Terrasses</b><span>Ubud, Bali</span><small data-i18n="work.c.tags"></small></div><i class="arr-c" data-icon="arrow"></i></div>
     </article>
   </div>
@@ -139,7 +188,7 @@
     <p class="sec-sub" data-i18n="why.lead"></p>
   </div>
   <div class="why-grid">
-    <figure class="why-img"><img src="assets/img/ph/how.jpg" alt="" loading="lazy"></figure>
+    <figure class="why-img"><img src="assets/img/ph/how.jpg?v=2" alt="" loading="lazy"></figure>
     <div class="why">
       <div class="why-it ic-host"><span class="why-ico" data-icon="bolt"></span><b data-i18n="why.1.t"></b><p data-i18n="why.1.d"></p></div>
       <div class="why-it ic-host"><span class="why-ico" data-icon="trend"></span><b data-i18n="why.2.t"></b><p data-i18n="why.2.d"></p></div>
@@ -149,7 +198,7 @@
   </div>
   <div class="dark studio">
     <div class="studio-top">
-      <figure class="studio-photo"><picture><source media="(max-width: 900px)" srcset="assets/img/studio-equipe-mobile.jpg?v=5" width="1080" height="897"><img src="assets/img/studio-equipe.jpg?v=6" alt="Verlaine" loading="lazy" width="1080" height="1456"></picture></figure>
+      <figure class="studio-photo"><picture><source media="(max-width: 900px)" srcset="assets/img/studio-equipe-mobile.jpg?v=5" width="1080" height="897"><img src="assets/img/studio-equipe.jpg?v=6" alt="The Verlaine team" data-i18n-alt="team.alt" loading="lazy" width="1080" height="1456"></picture></figure>
       <div class="studio-txt">
         <span class="flag-fr" role="img" aria-label="France"></span>
         <h3 data-i18n="team.h"></h3>
@@ -202,7 +251,7 @@
       <div><h2 id="pTitle"></h2><p id="pSub"></p></div>
       <div class="sh-act">
         <a class="btn btn-sm" href="#devis" data-open><span data-i18n="proj.cta"></span><i class="arr" data-icon="arrow"></i></a>
-        <button class="m-close" type="button" data-close aria-label="×"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <button class="m-close" type="button" data-close aria-label="Close" data-i18n-aria="ui.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
     </div>
     <p class="sh-concept" id="pConcept" hidden data-i18n="proj.concept"></p>
@@ -257,7 +306,7 @@
 <!-- Pop-up : recevoir le devis -->
 <dialog class="modal" id="modal" aria-labelledby="mTitle">
   <div class="m-in">
-    <button class="m-close" type="button" data-close aria-label="×"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button class="m-close" type="button" data-close aria-label="Close" data-i18n-aria="ui.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <h2 id="mTitle" data-i18n="contact.h2"></h2>
     <p class="m-sub" data-i18n="contact.txt"></p>
     <div class="recap" id="recap"></div>
@@ -281,9 +330,10 @@
   <a class="btn btn-light" href="#quote" data-i18n="mbar.btn"></a>
 </div>
 
-<script src="assets/js/offer-data.js?v=sm7"></script>
+<script src="assets/js/offer-data.js?v=sm8"></script>
 <script src="assets/js/icons.js"></script>
-<script src="assets/js/i18n.js?v=np2"></script>
-<script src="assets/js/app.js?v=np2"></script>
+<script src="assets/js/i18n.js?v=off4"></script>
+<script src="assets/js/app.js?v=off4"></script>
+<script src="assets/js/motion.js?v=off1" onerror="document.documentElement.classList.remove('mv')"></script>
 </body>
 </html>
