@@ -102,6 +102,7 @@
         const out = await res.json().catch(() => ({}));
         if (!res.ok || String(out.success) === "false") throw 0;
         msg.textContent = L.t("f.ok"); e.target.reset();
+        if (window.gtag) gtag("event", "generate_lead");   /* compteur : une demande envoyée, sans aucun détail */
       } catch (_) { msg.textContent = L.t("f.err"); }
     } else {
       window.open(waLink([f.name, f.email, f.whatsapp, f.message].filter(Boolean).join("\n")), "_blank", "noopener");
