@@ -20,8 +20,12 @@
 .pg-text > * + * { margin-top: 18px; }
 .pg-text h3 { margin-top: 40px; font-size: 22px; font-weight: 400; letter-spacing: -.02em; line-height: 1.25; }
 .pg-text h3 + * { margin-top: 8px; }
+.pg-text > h3:first-child { margin-top: 0; }
 .pg-text ul, .pg-text ol { padding-left: 20px; }
 .pg-text li + li { margin-top: 8px; }
+.pg-text .pg-names { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; padding: 0; list-style: none; }
+.pg-text .pg-names li { margin: 0; padding: 9px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+.pg-text .pg-names strong { margin-right: 6px; color: var(--ink); font-size: 17px; font-weight: 400; }
 .pg-text li::marker { color: var(--muted); }
 .pg-text a, .pg-note a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .pg-text a:hover, .pg-note a:hover { color: var(--muted); }
@@ -42,6 +46,9 @@
 .pg-points h3, .pg-points b { display: block; font-size: clamp(20px, 1.8vw, 24px); font-weight: 300; letter-spacing: -.02em; line-height: 1.25; }
 .pg-points p { margin-top: 8px; max-width: 34em; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .pg-steps { grid-template-columns: repeat(4, 1fr); }
+.pg-steps p a { color: var(--ink); }
+.pg-in { display: table; margin-top: 10px; color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.faq details p a, .pg-steps p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 /* Le projet Lavender, en une ligne */
 .pg-case { display: grid; grid-template-columns: 5fr 7fr; align-items: stretch; overflow: hidden; border-radius: var(--r-l); background: #111; color: #fff; }
@@ -91,6 +98,7 @@
   .pg-hero .lead { font-size: 18px; }
   .pg-text { font-size: 16px; }
   .pg-points, .pg-steps { grid-template-columns: 1fr; }
+  .pg-text .pg-names { gap: 0 16px; }
   .pg-pair { gap: 8px; } .pg-pair img { border-radius: 14px; }
   .pg-gal figcaption { top: 10px; left: 10px; }
   .pg-gal { gap: 8px; }
